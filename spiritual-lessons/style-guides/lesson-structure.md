@@ -1,203 +1,28 @@
 # Lesson Structure Style Guide
 
-This file defines the standard structure, tone, and quality expectations for every
-lesson prepared using this toolkit. Use it as a checklist and reference during
-lesson preparation.
+Use this for a full Orthodox teaching lesson. Preserve an existing lesson's approved form. An article needs reader prose, not a speaker guide. An actual Bible-study session follows the [shared guide structure](../references/shared/bible-study-guide-structure-standard.md), not this lesson plan.
 
----
+## Give the lesson one burden
 
-## Standard Lesson Structure
+Choose a title and a central spiritual claim, not just a topic. Orient the hearer to the Scripture and its stakes. A contrast, question, argument, plain explanation or verified image can open the lesson. Do not invent a scene. “Christ Meets the Man at Bethesda” is better than making the man's disability the title's metaphor for chosen guilt.
 
-Use this as a planning menu, not a compulsory visible outline. Preserve an existing lesson's approved form and the active publication schema. Optional apparatus earns space through reader benefit; omit irrelevant sections without non-applicability filler. Bible-study guides follow the shared Bible-study guide structure standard, not this lesson menu.
+Use the relevant Scripture before explaining it; do not assume the room has it memorized. Give only the background that helps people hear these words. Across the whole lesson let the text, its meaning in Christ, and a fitting response belong together. An argument can unfold, a lament can remain honest, and praise need not end as a rebuke. Keep teacher directions out of the reader's prose.
 
-### 1. Title
-Clear, evocative, spiritually oriented. Should name the burden, not just the topic.
+## Choose supporting material, not headings to fill
 
-- A title such as *"Christ Meets the Man at Bethesda"* can name the encounter without turning disability into chosen guilt. Choose a sharper burden only when the passage supports it; do not equate physical paralysis with a moral fault.
+- **Orthodox meaning:** Explain what matters here about Christ, prayer, repentance, salvation or the life of the Church. Use concrete language and define a technical term on first use. Add a glossary only if it will help the teacher.
+- **Fathers and sources:** Let the witness clarify the passage. Verify the work and context for quotations and named paraphrases; quote only when the words add force and rights allow it. Use the [patristic sourcing policy](../references/shared/patristic-sourcing-policy.md). Cite substantive sources actually used; group by source role when it helps, with no empty categories.
+- **Typology and worship:** Distinguish received typology from a pastoral analogy. Verify the occasion, service and appointed words before calling something a Coptic reading. A hymn, sacrament or prayer belongs here when it helps the hearer understand or live the passage; a thematic resonance is not an appointment.
+- **Visuals:** Use a map, icon or image only if it helps and visual work is in scope. Show what the chosen item actually teaches. Confirm provenance, identity and rights in the [visual standard](../references/shared/orthodox-visual-assets.md). Keep captions factual and presentation directions in teacher notes.
 
-### 2. Main Burden
-One short paragraph. The single spiritual claim the lesson is making.
-What do you want the hearer to walk away having understood, felt, and been moved toward?
+## Bring it home without forcing it
 
-### 3. Opening Hook
-A question, textual contrast, direct explanation, argument, or verified image that opens the passage's actual stakes. An epistle may begin with its reasoning; a lament need not be resolved at the opening. Do not invent a scene or require an everyday anecdote before Scripture.
+Choose a response the hearer can picture: a particular petition to pray, mercy to receive without pretending to feel better, or a kindness someone can freely accept. Name sin honestly without mistaking illness, disability, injury, grief or temptation for guilt. Keep essential cautions close to the claim. End in hope, repentance, praise, prayer or quiet as the passage warrants, not with a generic call to try harder. A short original or properly sourced closing prayer is optional.
 
-Examples:
-- A question that exposes a familiar spiritual struggle
-- A contrast between what we expect and what Scripture shows
-- A brief image or scene that mirrors the passage's theme
+Read the lead and changed prose for cadence. Keep the line that makes the passage clearer; cut the second explanation, the ornamental example and the question with an obvious answer. Do not change Scripture or verified quotations for house style.
 
-### 4. Scriptural and Historical Context
-- Who wrote this? When? To whom?
-- What is happening in the narrative around this passage?
-- What would the original hearers have understood that we might miss?
-- Include name meanings, geography, cultural or religious background where illuminating
+## Equip the servant who will teach it
 
-### 5. Main Teaching Sections
-Work through the passage section by section or verse by verse.
+For a full lesson, keep one `Teaching guide` near the end with plain passage or topic labels. Include only useful prompts: **Ask** about something the group can see in the text; **Watch for** a real misreading; **Emphasize** a line worth slowing down for; **Connect** a point readers might miss; or **Show** an actual selected visual. Do not repeat the same questions elsewhere or require private disclosures. Fit the length to Scripture reading, pauses and discussion, not a word count.
 
-Across the whole lesson, secure these reader outcomes without repeating a four-step application sequence after every section:
-1. **What is happening** - explain the text plainly
-2. **What it reveals** - about God, Christ, man, sin, salvation, or the spiritual life
-3. **Spiritual application** - what does this mean for how we live and pray?
-4. **Personal connection** - speak directly to the hearer's interior life
-
-Use the relevant passage text before explaining it. Do not assume the hearer has it memorized. Keep the body as clean lesson prose. Do not embed teacher scaffolding in the body.
-
-### 6. Orthodox Theological Significance
-What does this passage reveal that is distinctly important to Orthodox theology?
-- The nature of Christ
-- Theosis and the healing of human nature
-- The sacramental life
-- Repentance and return
-- The Holy Spirit
-- The Church as the Body of Christ
-
-Do not flatten this into generic Christian doctrine. Be Orthodox and specific.
-
-### 7. Patristic Insight
-Use verified patristic material when it illuminates this passage. Keep a quotation when its actual wording adds interpretive force, spiritual texture, or necessary qualification, not to satisfy a count. A fuller excerpt is appropriate when the source's argument needs it; omit redundant quotations.
-
-Rules:
-- Only use real, verifiable quotes with attribution: Father's name, work title, and chapter/section or homily number where possible
-- Prefer specific citations such as `St. Basil, On the Holy Spirit 15.36` over vague attribution
-- If the exact primary-source citation is unavailable, provide the source where the quote was found and say it is not a primary-source citation
-- If exact wording is uncertain, paraphrase only after verifying the named witness's teaching and work/section locator. Otherwise remove the attribution or mark a bounded editorial inference. Collective claims require evidence for their stated scope, not vague unanimity.
-- Never invent or approximate a quote and present it as real
-- Include a brief historiographical caveat when a traditional attribution or historical claim is contested
-
-Potential sources for lesson content, subject to the source-role and reception distinctions in `../references/shared/patristic-sources.md` (modern pastoral writers are not ancient Fathers):
-- St. Athanasius (Incarnation, Christology)
-- St. Cyril of Alexandria (Christology, John's Gospel)
-- St. John Chrysostom (practical, pastoral, homiletical)
-- St. Basil the Great (ascetic life, Holy Spirit)
-- St. Gregory of Nyssa (mystical, theosis)
-- St. Macarius the Great (prayer, inner life)
-- St. Isaac the Syrian (stillness, compunction, mercy)
-- Pope Shenouda III (accessible, pastoral, Coptic)
-- Fr. Matthew the Poor / Matta el-Meskeen (deep, contemplative)
-
-### 8. Old Testament Links and Typology
-Use this optional section only when a source-grounded type or intertext clarifies the passage. Distinguish received typology from an editorial pastoral analogy; do not turn every object or moral theme into a type, or explain an irrelevant omission in reader prose.
-
-Show how the passage or theme fulfills or mirrors an Old Testament type:
-- Person (e.g. Joseph as a type of Christ)
-- Event (e.g. the bronze serpent as a type of the Cross)
-- Prophecy (e.g. Isaiah 53 fulfilled in the Passion)
-- Liturgical rite (e.g. the Passover lamb)
-- Temple, priesthood, sacrifice, exile, return, wisdom, kingship, covenant, or creation imagery
-
-This section reinforces the unity of Scripture and Christ as the fulfillment of all things.
-
-### 9. Liturgical and Sacramental Connection
-Connect the passage to the life of the Church:
-- Which feast or fast does this speak to?
-- Is this passage used in the liturgy, the Agpeya, or a particular rite?
-- How does the Eucharist, Baptism, Repentance, or another sacrament illuminate the text?
-- What hymn or liturgical prayer echoes this theme?
-
-### 10. Iconography Connection 🖼️
-Research and evaluate whether Orthodox/Coptic iconography can enhance the lesson.
-
-Include this optional section when it materially helps the teaching and visual research is in scope:
-- Name relevant icons or iconographic scenes when they exist: feast icons, saint icons, biblical scenes, council icons, martyrdom scenes, or symbolic motifs
-- Explain how the icon's composition, figures, gestures, inscriptions, placement, colors, or symbols clarify the lesson's meaning and spiritual benefit
-- Use iconography as theology in color, not as decoration or generic slide art
-- If an actual icon image is provided or needs close identification, follow a visual-evidence workflow: inspect the image, read inscriptions, distinguish certainty levels, verify provenance and reuse rights, and avoid overclaiming
-- If no meaningful iconographic overlap exists, omit the section. Any needed research limitation belongs in preparer/source notes.
-
-### 11. Personal Spiritual Contemplation
-A quieter, more interior section. Invite the hearer to sit with the passage personally.
-- A reflective question directed inward
-- A silence prompt or contemplative image
-- A brief prayer posture or invitation to confession
-
-### 12. Practical Application for Adult Life
-Concrete, honest, non-generic. What does this mean on Monday morning?
-- Name specific struggles, temptations, or patterns
-- Broaden application where the text warrants it without making every reader the same offender. Distinguish sin, temptation, illness, suffering, and injury; do not blame the wounded or imply that legitimate care rivals faith.
-  - Greed: include money, time, attention, forgiveness, hospitality, control, and possessiveness
-  - Prayer: include formal prayer, dependence, attention, repentance, presence, listening, and daily responsiveness to God
-  - Suffering: include physical suffering, loneliness, humiliation, grief, spiritual dryness, family burdens, hidden wounds, and moral struggle
-- Suggest a specific prayer practice, act of repentance, or change of habit
-- Do not close with vague exhortation ("let us all strive to...")
-
-### 13. Conclusion
-Bring the lesson's burden home. Restate the core claim in light of everything covered.
-End pointing to Christ, not to the hearer's effort.
-
-### 14. Discussion Questions
-3 to 5 questions. Mix of types:
-- One that opens the text to reflection
-- One that connects to personal experience
-- One that challenges comfortable assumptions
-- One that points toward action or prayer
-
-Avoid yes/no questions. Avoid questions with obvious answers.
-
-### 15. Closing Prayer (Optional)
-A short prayer that embodies the lesson's burden. Can be original or drawn from the
-Agpeya, liturgy, or a Father's writings.
-
-### 16. Teaching guide
-Near the end of every full lesson, include one teacher-facing `Teaching guide`, organized by passage or major section with plain section labels. Use plain section labels rather than application-specific same-page heading links. Include:
-- Ask: discussion question
-- Emphasize: teaching emphasis
-- Watch for: common misunderstanding, pastoral caution, or accuracy caveat
-- Connect: link to Christ, the Church, repentance, worship, or the lesson's arc
-- Show: how and when to use a specific icon, map, slide, or handout, naming the embedded image when relevant
-- Timing notes, where to linger, where to compress, and key sentences to say slowly when useful
-
-Do not put slide, handout, or image-use instructions in the body or under image captions.
-
-### 17. Reference Terms / Glossary
-Define technical, patristic, liturgical, historical, Greek, Hebrew, Coptic, Syriac, or iconographic terms used in the lesson. Keep definitions brief and useful for a teacher.
-
-### 18. Sources and Further Reading
-For substantial lessons, cite sources actually used and group by source role when useful; do not add empty categories:
-- **Primary sources:** Scripture, Fathers, councils, canons, liturgical texts, Synaxarium entries, and ancient sources, cited by chapter/section where possible
-- **Secondary academic sources:** include relevant scholarship when it resolves an actual question, not merely to complete a checklist
-- **Coptic Orthodox / pastoral sources:** Church-published material, monastery resources, sermons, or books used
-- **Iconography / image sources:** source/provenance for icons discussed or proposed for slides, noting tradition when available
-- **Web pages and non-academic sources cited:** list these separately so they are not confused with academic sources
-
----
-
-## Tone Guidelines
-
-| Do | Do not |
-|---|---|
-| Warm, clear, spiritually serious | Cold, academic, lecture-like |
-| Substantial and deep | Shallow or motivational |
-| Speak to the heart directly | Address only the intellect |
-| Name sin and struggle honestly | Soften or avoid hard truths |
-| Use specific Orthodox language | Use vague generic Christian language |
-| Let Scripture carry the weight | Over-explain or over-illustrate |
-
-Write as a sincere teacher, not a simulated spiritual elder. Let the passage console, lament, praise, argue, explain, or rebuke as warranted; do not diagnose hidden motives in every section. Use no em dashes in original prose. Preserve exact Scripture and authenticated quotations.
-
----
-
-## Length
-
-A typical adult meeting lesson runs 35 to 50 minutes when taught.
-In written form this is roughly 1,500 to 3,000 words depending on depth.
-
-A discussion-heavy lesson can be shorter in content and longer in questions.
-A Scripture study can be longer in content with fewer discussion questions.
-
----
-
-## File Naming
-
-```
-series-name/
-├── overview.md
-├── 01-lesson-title.md
-├── 02-lesson-title.md
-
-standalone/
-├── lesson-title.md
-```
-
-Use lowercase, hyphens, no spaces, two-digit numbering for series lessons.
+Use lowercase hyphenated filenames and two-digit numbering where a series uses ordered filenames. Keep a series overview in `overview.md`.

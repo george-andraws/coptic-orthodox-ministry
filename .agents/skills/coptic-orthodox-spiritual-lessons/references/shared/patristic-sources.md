@@ -1,8 +1,6 @@
 # Patristic Reference Guide
 
-This file provides a working reference of the Church Fathers most commonly drawn upon when explaining Scripture from an Orthodox perspective. It is meant to help the skill stay grounded in real positions and avoid fabricating quotations or attributions. When uncertain about a Father's specific position, default to "the Fathers teach" or "the patristic tradition holds" rather than inventing a citation.
-
-the lesson author's specifically wants Bible-study patristic work to draw from a broader set of Fathers than the usual narrow Chrysostom/Athanasius/Cyril lane. Include the early apologists, Latin Fathers, and modern Coptic Orthodox pastoral fathers below when they genuinely illuminate the passage.
+This directory suggests where to look, not what to attribute. Search widely across ancient exegetes and modern pastoral writers, then verify the actual work and its context. Keep ancient witness, modern pastoral guidance and Coptic ecclesial reception distinct.
 
 ## Apostolic, Apologetic, and Early Catholic Witnesses
 
@@ -157,10 +155,10 @@ When working with passages where Christological formulation matters (the Council
 
 ## How to use this reference
 
-When the skill needs to cite a Father:
-1. If you genuinely know a Father's distinctive position on the passage, attribute it.
-2. If you know the consensus but not the specific source, attribute to "the Fathers" or "the patristic tradition."
-3. Summarize/paraphrase the Father's teaching first. If exact wording and source status are verified, add a brief direct quote gem for authenticity; if the quote is unverified, paraphrase instead.
+1. Use the directory entries as leads. Verify what the writer actually says in the named work and context before attributing a paraphrase. Quote exact words only when wording, locator and rights are verified and the quote adds something.
+2. If the claim cannot be verified, identify it as an editorial reading or omit it. A collective attribution needs evidence of its scope; it is not a fallback for an unknown source.
+
+Match the search to the passage:
 4. For passages with major Christological weight, prefer Cyril of Alexandria, Athanasius, Irenaeus, Hilary of Poitiers, and Maximus the Confessor.
 5. For passages with major moral or pastoral weight, prefer Chrysostom, Basil, Cyprian, Ambrose, Augustine, and Isaac the Syrian.
 6. For Old Testament typology, prefer Ephrem the Syrian, Justin Martyr, Irenaeus, Cyril of Alexandria, and Maximus.

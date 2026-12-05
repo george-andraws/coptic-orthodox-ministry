@@ -110,9 +110,9 @@ Convert these into concrete practices: confession, cutting off an occasion of si
 ## Verification pitfalls
 
 - Preserve approved Scripture exactly. Never rewrite biblical wording to silence a prose or visual-term warning.
-- `verify_session_guide.py` may emit a nonfatal visual warning because the Scripture itself contains words such as `image`. Judge the exit code and quality-contract output. Do not add decorative art merely to silence a regex.
+- When your project supplies a session-guide verifier, distinguish genuine failures from incidental warnings (for example, Scripture containing the word `image`). Otherwise inspect the saved structure and sources manually. Do not add decorative art to pass a checker.
 - Link biblical footnotes directly to the cited passage when possible; this improves portability and clears URL-hygiene warnings.
-- Check that every direct patristic quotation has a portable Markdown footnote with a direct/deep URL.
+- Check that every direct patristic quotation has a portable footnote with a precise work and passage locator. Add the direct/deep URL when available; cite a verified print-only source without inventing a link.
 - Verify all URLs independently. A publisher page that returns HTTP 403 to automated checks may still be live, but prefer a stable bibliographic or preview page that can be verified when one exists.
 - For a guide-only request, revise and verify only the canonical guide. Do not silently regenerate indexes, compiled guides, audio, PDFs, slides, or logs.
 

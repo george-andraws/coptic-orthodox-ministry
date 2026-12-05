@@ -13,7 +13,8 @@ This is a passive, portable reference library. It does not replace a primary les
 
 - `references/patristic-sources.md` and `references/patristic-sourcing-policy.md`: verify attribution and source status.
 - `references/source-confidence.md`: classify and state confidence honestly.
-- `references/bible-study-guide-structure-standard.md` and `references/bible-study-quality-contract.md`: structure and audit substantial study guides.
+- `references/orthodox-content-routing.md`: choose lesson, study, passage explanation, lookup, or ministry communication before drafting.
+- `references/bible-study-guide-structure-standard.md` and `references/bible-study-quality-contract.md`: structure, prose and review for substantial study guides.
 - `references/lexical-and-translation-depth-standard.md`: use language study responsibly.
 - `references/orthodox-depth-bar.md` and `references/spiritually-edifying-exegesis-voice-standard.md`: preserve spiritual depth and readable prose.
 - `references/orthodox-literary-voice-synthesis.md`: write beautiful source-aware prose without imitation.

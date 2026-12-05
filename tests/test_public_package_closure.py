@@ -48,6 +48,30 @@ class PublicPackageClosureTest(unittest.TestCase):
                     f"missing shared input: {package['name']}/{shared_name}",
                 )
 
+    def test_bundled_markdown_links_stay_inside_each_install(self):
+        for package in MANIFEST["packages"]:
+            root = REPO_ROOT / MANIFEST["mirror_root"] / package["name"]
+            for source in sorted(root.rglob("*.md")):
+                text = source.read_text(encoding="utf-8")
+                for link in re.findall(r"\]\(([^()\s]+\.md)(?:#[^()\s]+)?\)", text):
+                    if "://" in link or link.startswith(("/", "mailto:")):
+                        continue
+                    with self.subTest(package=package["name"], source=source.name, link=link):
+                        target = (source.parent / link).resolve()
+                        self.assertTrue(target.is_relative_to(root.resolve()), link)
+                        self.assertTrue(target.is_file(), link)
+                        self.assertTrue(target.read_bytes().strip(), link)
+
+    def test_passive_reference_package_matches_shared_owners(self):
+        package = REPO_ROOT / "orthodox-shared-references" / "references"
+        owners = REPO_ROOT / "shared-references"
+        expected = sorted(p.name for p in owners.glob("*.md"))
+        self.assertTrue(expected)
+        self.assertEqual(expected, sorted(p.name for p in package.glob("*.md")))
+        for name in expected:
+            with self.subTest(reference=name):
+                self.assertEqual((owners / name).read_bytes(), (package / name).read_bytes())
+
     def test_portable_public_package_sources_have_no_private_markers(self):
         packages = [
             package

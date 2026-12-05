@@ -10,9 +10,8 @@ Christ-centered, patristically grounded, and pastorally useful.
 **Browse lessons:** Navigate the series and standalone tables below.
 Each lesson links directly to the full markdown file.
 
-**Use with AI:** Copy the system prompt from
-[system-prompts/claude-projects.md](system-prompts/claude-projects.md)
-into Claude, ChatGPT, or any LLM to generate new lessons in the same style.
+**Use with AI:** Copy the **SYSTEM PROMPT** section from the
+[shared prompt](system-prompts/universal.md#system-prompt) into your assistant's instructions field. The platform setup notes point to that same text.
 
 **Install as a skill (Claude Code, Cursor, Codex):**
 ```bash

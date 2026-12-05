@@ -40,7 +40,7 @@ When a guide or lesson discusses an icon, map, manuscript, museum object, site, 
 - a Markdown image URL such as `![alt](https://...)`, or
 - a clear source link with attribution and rights/license note if embedding is not appropriate.
 
-Place the image/link near the relevant explanation, in `Iconography Connection 🖼️` or `Iconography and Visual Teaching 🖼️`, or in a clear image/map/source subsection. The body and iconography sections describe what the image is and what it means. Teaching-use directions belong only in the final `## Spiritual Fruit 🍇` followed by sibling H2 `## Teaching Notes`, using a plain passage label and an optional Show category in accordance with the adopted structure standard.
+Place the image or source link beside the explanation it supports. Keep directions for presenting it in the artifact's teacher apparatus: the `Teaching guide` for a full lesson or `Teaching Notes` for a Bible-study guide under its adopted structure. An article does not need teacher apparatus merely because it has an image.
 
 ## Source captions
 

@@ -54,17 +54,11 @@ For Gregory of Nyssa, the useful pattern is:
 - **Anthropology** - *On the Making of Man*, image of God, freedom, dignity, and man's vocation to communion.
 - **Resurrection and grief** - *On the Soul and the Resurrection*, including St. Macrina as teacher and the pastoral setting after Basil's death.
 - **Nicene defense** - *Against Eunomius*, defending the mystery of God against rationalistic reduction.
-- **Liturgical/hymnology caution** - unlike Gregory the Theologian, Gregory of Nyssa is not chiefly tied to a named Coptic anaphora or famous Coptic hymn; make subtler connections to apophatic worship, endless praise, and resurrection hope without claiming direct hymnological dependence unless sourced. See `references/gregory-of-nyssa-lesson-notes.md`.
+- **Liturgical caution:** Do not infer a Coptic hymn, anaphora or direct liturgical connection from the shared name Gregory. Verify the named person and service against the actual witness.
 
-## Teaching guide format for long preparer drafts
+## Teaching guide for long preparer drafts
 
-Near the end, add one `Teaching guide` organized by major section with plain section labels. Do not use same-page a Markdown knowledge base heading links. Use 3-5 bullets per block:
-
-- Ask: discussion question or opening prompt
-- Emphasize: the main teaching point to press out loud
-- Watch for: pastoral caution, likely misunderstanding, or accuracy caveat
-- Connect: practical application or link to Christ, the Church, repentance, worship, or the series arc
-- Show: how and when to use a specific icon, map, slide, or handout, naming the embedded image when relevant
+Follow the [lesson structure guide](../style-guides/lesson-structure.md). Give a servant the question, caution or line worth repeating that will make this particular teaching clearer. Include directions for a visual only if the lesson actually uses it.
 
 This keeps a long instructional draft usable as a talk guide without putting teacher scaffolding in the body.
 

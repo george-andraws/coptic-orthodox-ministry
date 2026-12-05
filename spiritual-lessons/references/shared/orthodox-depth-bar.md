@@ -1,6 +1,6 @@
 # Orthodox Depth Bar
 
-Use these as optional diagnostic examples for the single rubric in `references/bible-study-quality-contract.md`, not additional promotion levels, numerical scores or apparatus requirements. The passage and comparative reader gain determine what belongs. A strong guide may use no quote, lexical note or visual when none adds value.
+Use these as optional diagnostics for the [quality contract](bible-study-quality-contract.md), not additional promotion levels, numerical scores or apparatus requirements. The passage and comparative reader gain determine what belongs. A strong guide may use no quote, lexical note or visual when none adds value.
 
 ## Shallow
 
@@ -31,7 +31,7 @@ Use these as optional diagnostic examples for the single rubric in `references/b
 - Language and translation-shape notes, when present, reveal something the reader would otherwise miss and serve the passage's theology, worship, patristic reading, pastoral guardrail, or spiritual fruit. In NT work, strong guides actively notice original Greek or Aramaic terms that materially deepen interpretation, such as Logos, Paraklētos, or distinct Greek words flattened into one English rendering, without forcing unsupported distinctions.
 - Spiritual application is concrete and actionable for adults, either woven into the explanation or substantial enough for its own `### For our life` subsection.
 - Lectionary and Synaxarium material is verified or clearly marked with scoped uncertainty. A commemorated saint, feast, or liturgical day tied to the passage is named and allowed to shape the study when evidence exists.
-- Teaching material follows `references/bible-study-guide-structure-standard.md`. Coherent final Teaching Notes should replace a pile of fragments when the guide is being newly written or its structure is explicitly in scope; this diagnostic does not by itself authorize a layout migration.
+- Follow the [guide structure standard](bible-study-guide-structure-standard.md) for exact Teaching Notes placement. Coherent final Teaching Notes should replace a pile of fragments when the guide is being newly written or its structure is explicitly in scope; this diagnostic does not by itself authorize a layout migration.
 
 ## Excellent
 

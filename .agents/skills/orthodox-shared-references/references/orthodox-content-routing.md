@@ -10,6 +10,7 @@ For existing Bible studies, revision is the ordinary mode. Resolve the actual ta
 - **Single existing Bible-study guide revision:** read the whole baseline, preserve its strengths, and apply the shared quality contract. Use `orthodox-biblical-explanation` when interpretation needs work; request visual or source research only when material and in scope.
 - **Single new or verified missing session guide:** resolve the exact passage and its place in the book project first, then use the shared guide standards with `orthodox-biblical-explanation`. Do not duplicate an existing guide.
 - **Orthodox lesson, adult meeting lesson, feast/fast lesson, saint lesson, article, or reflection:** primary `coptic-orthodox-spiritual-lessons`.
+- **Short invitation for a lesson or church event:** use the relevant package's invitation guidance; use `orthodox-outreach-communications` for congregational service, outreach or ministry updates. Drafting does not authorize sending.
 - **Passage explanation only:** primary `orthodox-biblical-explanation`. It supports lessons and Bible studies but does not take over their full deliverables when only explanation is requested.
 - **Apocalyptic passage requiring specialized interpretation:** use `orthodox-apocalyptic-exegesis` for the specialized interpretive method, within the scope of the requested deliverable.
 - **Lectionary question only:** consult authoritative Coptic lectionary sources and verify the day, service, edition, and passage boundaries. Distinguish an actual reading appointment from thematic resonance.

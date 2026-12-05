@@ -22,26 +22,9 @@ Useful core sentences:
 - The `Vision of Theophilus` is an important Coptic tradition behind the fuller route memory, associated with Pope Theophilus of Alexandria, but surviving textual witnesses are later. Do not present every route detail as Gospel-level certainty.
 - For current rite details, verify against Coptic Reader / local rite sources when possible. The feast is 24 Pashons and is one of the seven minor feasts of the Lord; it commonly uses festive / joyful tune. Because 24 Pashons can fall during the Holy Fifty Days, be careful about overlap between Holy Fifty melodies and feast-specific hymns/responses. Local practice can vary.
 
-## Lectionary pattern to verify locally
+## Worship connection
 
-Always verify with the lesson author's local lectionary helper before asserting readings. A verified example for June 1, 2026 / 24 Pashons / Entrance into Egypt returned:
-
-### Vespers
-- Psalm: Psalm 105:23, 27
-- Gospel: Matthew 4:12-17
-
-### Matins
-- Psalm: Psalm 106:21, 22, 4
-- Gospel: Matthew 12:15-23
-
-### Divine Liturgy
-- Pauline: Ephesians 2:1-22
-- Catholic: 1 John 4:7-19
-- Praxis: Acts 7:20-34
-- Psalm: Psalm 105:36, 38
-- Gospel: Matthew 2:13-23
-
-Interpretive key: Ephesians 2 prevents the lesson from becoming geography or ethnic pride only. Egypt becomes an icon of those who were far off being brought near in Christ.
+Verify the actual occasion, service and appointed reading from an authoritative Coptic service text or edition available to the reader. Do not infer Gregorian dates, tune or readings from an example or from the feast title. Where the verified Liturgy includes Ephesians 2, explain what it contributes: the feast can speak of those who were far off being brought near in Christ rather than becoming a lesson in geography or ethnic pride.
 
 ## Patristic anchors
 

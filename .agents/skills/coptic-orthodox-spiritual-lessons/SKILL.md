@@ -24,7 +24,7 @@ Do not assume a private vault, calendar, licensed corpus, document service, or d
 5. For Beatitudes, Pentecost kneeling prayers, or the Holy Family's entry into Egypt, load the matching reference in `references/`.
 6. Use `references/shared/source-confidence.md`, `references/shared/patristic-sourcing-policy.md`, and `references/shared/orthodox-depth-bar.md` whenever claims or quotations need checking.
 
-Unless the user explicitly asks to draft immediately, offer a concise direction pass: audience, occasion, governing burden, main text, and a recommended arc. Do not let clarification prevent a useful answer when the request already supplies these.
+For a clear drafting brief, begin. Offer a concise direction pass when the request is exploratory or a real choice of audience, passage or burden remains. A revision does not restart intake.
 
 ## Revision and scope
 
@@ -34,17 +34,7 @@ For St. Basil iconography, read `references/basil-iconography-notes.md`.
 
 ## Lesson standard
 
-A complete adult lesson normally has:
-
-1. A title, audience/occasion, Scripture focus, and a one-paragraph main burden.
-2. A spoken opening hook.
-3. Scriptural and historical context that explains what is happening before application.
-4. Main teaching sections that move from text, to Christological and Orthodox meaning, to concrete spiritual response.
-5. Patristic insight with a specific, verifiable source; paraphrase and label it when an exact quotation cannot be checked.
-6. Old Testament, liturgical, sacramental, or iconographic connections only where they illuminate the topic.
-7. Practical application arising from the passage or doctrine, not generic encouragement.
-8. Discussion questions, a compact glossary when needed, sources, and an optional closing prayer.
-9. A final teaching guide: timing, emphasis, cautions, and ways to use verified visuals.
+A full adult lesson has one spiritual burden, a passage-led opening and teaching, a response the hearer can picture, and one compact teacher guide. The [lesson structure guide](style-guides/lesson-structure.md) owns the details. Choose the Fathers, worship, typology and visuals by what they actually teach here, not by what would fill a heading. Before handing off, keep the strongest true insight and cut repeated explanation.
 
 For saints and Fathers, teach the theological vision that shaped the person rather than giving a biography dump. Include enough chronology, places, controversies, works, and source confidence for the speaker to be accurate. Explain received liturgical attribution carefully when historical evidence is debated.
 

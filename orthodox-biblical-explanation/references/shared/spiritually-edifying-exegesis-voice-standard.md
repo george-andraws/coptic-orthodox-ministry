@@ -179,26 +179,15 @@ Identify the sentence and why its evidence supports the decision. Verify the foo
 
 **Weak:** “Trust more. Be prayerful. Stay hopeful.”
 
-**Better method:** take a claim already explained and name a plausible response: bring a particular fear into the passage's prayer, distinguish a request for protection from revenge, receive a promise without manufacturing a feeling, or give thanks for a gift already named. State what grace makes possible rather than assigning hidden motives to every reader.
+**Better:** In Jeremiah 52:31–34, the changed clothes and daily portion give a former captive a place at a table. Jerusalem's losses are still real. Thank God for one small mercy; then offer a kindness a grieving person can actually use, such as bringing a meal if they would welcome it. The meal need not fix anything to be an act of love.
+
+This is commentary, not a Scripture quotation or a formula. Let the actual detail do the work, then name a response that fits what grace makes possible.
 
 A passage of lament may teach truthful prayer and companionship, not immediate emotional resolution. An epistle may deepen understanding through its argument before asking for a decision. Delight is often the reader's recognition that the actual text has become clearer and livable, not an ornamental ending.
 
-## “Modern Chrysostom” review bar
+## Diagnose the draft
 
-A guide does not meet this bar because it is ornate or severe. It meets the bar when it:
-
-- stays close to the words of Scripture;
-- makes doctrine spiritually consequential;
-- speaks directly without becoming artificial or manipulative;
-- reveals Christ with Orthodox precision;
-- names sin concretely while showing the path of healing;
-- joins conviction with hope;
-- contains memorable lines earned by the exegesis;
-- equips a servant to teach and a reader to pray.
-
-## Review failures
-
-Return a guide for revision when any of these are present:
+When a passage feels thin or labored, locate the actual problem before asking for revision:
 
 - generic AI-sounding prose or interchangeable devotional filler;
 - introductions dominated by abstractions or commentary about what the passage supposedly does;

@@ -27,7 +27,7 @@ Cite Scripture and primary sources precisely. Do not invent quotations, universa
 
 ## Guide structure
 
-For a substantial study guide, use a passage-native opening, context, close explanation, canonical connections, Orthodox/patristic reception, spiritual fruit, teaching notes, glossary where needed, and sources. Read `references/shared/bible-study-guide-structure-standard.md` and `references/shared/bible-study-quality-contract.md` before producing a publication-ready guide. Use `examples/1-kings-13-example.md` as an example of level of care, not a template to copy mechanically.
+A short passage question deserves a direct answer, not a miniature study guide. For an actual new or structurally migrated guide, follow `references/shared/bible-study-guide-structure-standard.md`; preserve approved form in a bounded revision. Read `references/shared/bible-study-quality-contract.md` before writing guide prose or judging readiness. Use `examples/1-kings-13-example.md` as an example of care, not a template or edition authority.
 
 ## Boundaries
 

@@ -13,7 +13,7 @@ This repo contains:
 - **Style guides** for lesson structure, tone, source confidence, iconography, and ministry communication
 - **Shared references** for patristic sourcing, Coptic Orthodox source discovery, licensed Bible-library research, and visual asset usage
 
-Canonical authored sources live only in the four top-level skill directories and [`shared-references/`](shared-references/). Generated mirrors under [`.agents/skills/`](.agents/skills/) and the alias roots under `skills/` plus tool-specific directories are rebuilt from the manifest; do not edit those generated copies directly.
+Canonical authored skill files live in the seven package source directories declared in [`skill-packages.json`](skill-packages.json). Edit common standards in [`shared-references/`](shared-references/) and keep the passive package copies byte-identical. Generated bundles, [`.agents/skills/`](.agents/skills/) mirrors and alias symlinks are rebuilt from the manifest; do not edit them directly.
 
 The repository intentionally does not use `skills-lock.json`: these local package mirrors are generated build artifacts, not independently installed dependencies. External users can still install any top-level skill through `npx skills add` as shown below.
 
@@ -33,12 +33,11 @@ Everything is grounded in ancient Orthodox Christianity, especially the Coptic O
 
 ### Option A - Just copy a system prompt (no technical setup)
 
-1. Open [`spiritual-lessons/system-prompts/universal.md`](spiritual-lessons/system-prompts/universal.md)
-2. Copy the full contents
-3. Paste into the system/custom instructions field of Claude, ChatGPT, Gemini, or any other AI
-4. Start asking it to prepare lessons, series, or WhatsApp promos
+1. Open the [shared prompt](spiritual-lessons/system-prompts/universal.md#system-prompt).
+2. Copy only the **SYSTEM PROMPT** section into your assistant's instructions field.
+3. Ask for a lesson, Bible study, series plan, or invitation.
 
-Platform-specific versions are also available:
+Platform setup notes use the same prompt:
 - [`system-prompts/claude-projects.md`](spiritual-lessons/system-prompts/claude-projects.md) - for Claude.ai Projects
 - [`system-prompts/chatgpt-custom-gpt.md`](spiritual-lessons/system-prompts/chatgpt-custom-gpt.md) - for ChatGPT GPT Builder
 
@@ -61,7 +60,7 @@ npx skills add github.com/george-andraws/coptic-orthodox-ministry/exact-scriptur
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/outreach
 ```
 
-Each install target is self-contained: its referenced reusable instructions are shipped in the package or in `references/shared/`. The public packages deliberately omit personal vault paths, calendars, document IDs, delivery channels, provider settings, and other machine-specific production workflow details.
+Each install target includes its reusable instructions and bundled references. The tools, editions, and site-specific material needed to apply them may not be available. The public packages deliberately leave out personal vault paths, calendars, document IDs, delivery channels and private production workflows.
 
 The skills will be available to compatible AI coding agents automatically.
 

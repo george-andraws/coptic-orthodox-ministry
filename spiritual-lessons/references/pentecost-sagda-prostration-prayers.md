@@ -43,28 +43,8 @@ Use direct-source verification where practical.
 8. Personal contemplation: where do I need the Spirit to renew what is dry, proud, scattered, or fearful?
 9. Teacher notes: where to linger, what not to overclaim, and how to avoid reducing Sagda to trivia or nostalgia.
 
-## Visual / iconography precedent
+## Visual and pastoral teaching
 
-For Pentecost Sagda lessons, include the Pentecost icon inline near the top of the lesson when the final artifact is saved to a Markdown knowledge base, not only as a suggested image source. The icon is not decoration: use it to frame Pentecost as the Church gathered in unity, the Spirit descending, and the world (`Kosmos`) awaiting apostolic preaching.
+An authenticated Pentecost icon may help a full lesson when visuals are in scope. Teach from what the chosen icon actually shows, with an exact object or file source and confirmed reproduction rights. A lower crowned figure may be identified as Kosmos only when the chosen image and iconographic evidence support it. Keep interpretation in the lesson and attribution in the caption. Use portable Markdown for a cleared image; otherwise link to the source or omit the illustration. Do not assume an asset or private precedent is available.
 
-Known-good public-domain asset from the 2026 Sagda lesson:
-
-`Hermes/04-Reference/Coptic Orthodox Lessons/Assets/Icons/Pentecost-Novgorod-Descent-of-the-Holy-Spirit.jpg`
-
-Use this a Markdown knowledge base embed pattern:
-
-`![[Hermes/04-Reference/Coptic Orthodox Lessons/Assets/Icons/Pentecost-Novgorod-Descent-of-the-Holy-Spirit.jpg]]`
-
-Suggested caption:
-
-*Pentecost / The Descent of the Holy Spirit on the Apostles, Novgorod School. Public-domain image via PICRYL / Wikimedia Commons. The lower crowned figure is Kosmos, representing the world awaiting the apostolic preaching of the Gospel.*
-
-Before reporting completion, verify both the asset file and the embed are present in the saved note.
-
-## a Markdown knowledge base precedent
-
-A developed precedent lesson exists in the lesson author's vault:
-
-`Hermes/04-Reference/Coptic Orthodox Lessons/Lessons/Standalone/Pentecost - The Prostration Prayers Sagda.md`
-
-Use it as a model for future special-service lessons that need origin, historical context, current rite, readings, patristic anchors, contemplation, and inline iconography in one speaker-ready artifact.
+When explaining kneeling and prostration, teach what the bodily prayer expresses. Do not treat a person's physical inability to kneel as a lack of faith.

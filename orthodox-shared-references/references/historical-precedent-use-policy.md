@@ -12,17 +12,9 @@ Shared standards answer: what should be done now?
 
 When they conflict, current shared standards win unless the project owner explicitly asks to preserve the older structure for that book.
 
-## Current shared standards to prefer
+## Current standards take precedence
 
-Consult these shared references as needed:
-
-- `bible-study-quality-contract.md`
-- `bible-study-guide-structure-standard.md`
-- `bible-study-source-pack-template.md`
-- `orthodox-depth-bar.md`
-- `patristic-sourcing-policy.md`
-- `patristic-quote-gems-and-direct-footnotes.md`
-- `orthodox-visual-assets.md`
+Use the quality and structure standards bundled with the active skill. If a precedent raises a source-pack, patristic quotation, depth or visual question that the active package does not answer, consult the relevant reference from the optional `orthodox-shared-references` package. You do not need all of them to use a precedent.
 
 ## How to use a historical precedent
 

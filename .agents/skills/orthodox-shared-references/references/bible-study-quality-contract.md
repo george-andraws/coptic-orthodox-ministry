@@ -42,7 +42,7 @@ Keep **manuscript repair**, **underlying source resolution** and **release check
 
 **Release blockers:** altered/mismatched Scripture; unsupported quotation or authoritative attribution presented as fact; quotation used against an explicit source/task restriction; doctrinal contradiction; dangerous pastoral misreading; unresolved evidence controlling the interpretation. Beauty and verifier success cannot offset a blocker. Sensitive doctrinal formulations require a qualified Coptic theological reader rather than a model's author list as final authority. Distinguish an approval that is not claimed from an approval that the retained claim or explicit contract requires; a false rights-clearance or human-signoff flag alone must not manufacture a universal new gate. Identify the actual controlling claim and requirement, without inferring permission or clearance from silence.
 
-The guide should help a Coptic Orthodox reader understand the actual passage and live in Christ. Evaluate spiritual consequence across the whole guide, not by making every paragraph perform the same repentance sequence. Argument, lament, joy, consolation, wonder and plain explanation can each be faithful to the text. Explain unfamiliar technical terms where they matter. Speak as a sincere teacher, not a simulated spiritual elder.
+Write for a thoughtful parish adult: show the detail worth noticing, explain why it matters in Christ, and offer a fitting response where the passage asks for one. A reader should be able to picture the first step, whether praying a specific petition, giving thanks for a small mercy or offering help a neighbor can freely accept. Let an argument unfold or grief lament without a forced lesson at every turn. In the final pass, keep the strongest true sentence, cut repeated setup and generic uplift, and explain unfamiliar terms where they matter. Speak as a fellow Christian teacher, not as someone who knows the reader's hidden motives.
 
 ## Structure and optional apparatus
 
@@ -56,7 +56,7 @@ Optional geography, characters, language, typology, tables, iconography and scen
 
 ### Scripture and text frame
 
-Never type Scripture from memory. Retrieve and compare the approved text, preserving exact words, source punctuation, verse coverage and the actual frame.
+Retrieve the approved Scripture, not a remembered or adjacent edition. Compare wording and punctuation, then verify each disputed verse's opening and closing words, label and ordered occurrence in that edition. Identical continuous wording can hide a verse break borrowed from another witness. Read commentary separately: check who speaks or acts, to whom, and under what conditions or negation. Correct quotation does not validate a reversed paraphrase.
 
 - Approved NKJV NT source note: `Scripture is from NKJV.` Keep visible verse numbers, preferably inline `<sup>` markers in blockquoted paragraphs. Clear speech of Jesus uses semantic `<span class="words-of-christ">...</span>`, not raw color/style markup.
 - Brenton OT source note: `Embedded Scripture is from Brenton's English Septuagint (LXX).` Explain irregular source shape without inventing verses.

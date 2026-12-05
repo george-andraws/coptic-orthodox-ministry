@@ -10,7 +10,7 @@ Use this optional reference when a verified Father's own wording would add inter
 4. Introduce and interpret every quote. The quote should authenticate and deepen the teaching, not decorate it.
 5. Use the heading `Gems from the Fathers 💎` for body-level patristic quote sections, at the heading level required by the guide structure. Omit the subsection when there is no genuine direct or thematic patristic content.
 6. Attach a semantic Markdown footnote to each direct patristic quote, such as `[^athanasius-incarnation]`.
-7. The footnote definition itself contains the short citation and direct/deep URL. Do not make the footnote jump to an internal source-list anchor or say `See source [n]`.
+7. The footnote contains the short work and passage locator, with a direct/deep URL when available. For a verified print source, give a precise locator rather than inventing a URL. Do not send the reader through an internal source-list anchor.
 8. Keep `Sources and Further Reading` as a clean numbered list when the guide contains direct quote footnotes.
 
 ## Revision workflow
@@ -30,7 +30,7 @@ After patching a guide or batch:
 
 - Re-read the patched quote sections and source sections.
 - Check that every direct quote has a nearby footnote marker.
-- Check every footnote definition has a citation and direct/deep URL.
+- Check each footnote for a precise citation and, when available, a direct/deep URL.
 - Scan for old redundant-hop patterns: `See source`, `#src-`, `<a id=`, `stable source-list anchor`, `footnote links back`.
 - Verify numbered source lists are consecutive where present.
 - Run available guide validation and portable Markdown broken-link checks for the folder.

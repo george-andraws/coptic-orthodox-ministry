@@ -16,7 +16,7 @@ All content must meet these standards. This is not negotiable, and submissions t
 - **Fully Orthodox.** Aligned with the Coptic Orthodox Church, the Church Fathers, and ancient Orthodox Christianity.
 - **Christ-centered.** Every lesson, skill, or prompt should ultimately point to Christ: His person, His work, His Cross, His Resurrection, His Church.
 - **Biblically grounded.** Scripture is primary. Use it richly, accurately, and in context.
-- **Patristically informed.** The Fathers are a guide and a standard, not decoration. Only use real, verifiable patristic quotes. If you are not sure, paraphrase the theme and note it is consistent with the Fathers - do not invent or approximate attributions.
+- **Patristically informed.** The Fathers are a guide, not decoration. Verify the wording and work before quoting, and verify the named writer's teaching before paraphrasing. When the attribution cannot be supported, own the inference or omit it. Do not substitute a vague claim about what all the Fathers teach.
 - **Sacramental and ecclesial.** Content should connect to the life of the Church: liturgy, feasts, fasts, prayer, and the sacraments where relevant.
 
 ### What this repo is not
@@ -57,7 +57,7 @@ python3 scripts/sync_skill_packages.py --write
 python3 scripts/sync_skill_packages.py --check
 ```
 
-When adding or removing a file that must ship in a minimal agent package, update `skill-packages.json` in the same change. Shared material must be authored once in `shared-references/` and declared under the consuming package's `shared_imports`; never create or edit a package copy by hand.
+For shared standards, edit `shared-references/` first and copy each changed file byte-for-byte into `orthodox-shared-references/references/`, the passive install source. Keep the manifest complete. Check the package links and the passive reference copies with `python3 -m unittest discover -s tests` before committing.
 
 `--write` regenerates standalone shared bundles in `references/shared/`, rebuilds `.agents/skills/*`, and repairs the alias symlinks under `skills/`, `.claude/skills/`, `.codebuddy/skills/`, `.cortex/skills/`, `.factory/skills/`, `.kilocode/skills/`, `.mcpjam/skills/`, `.mux/skills/`, `.openhands/skills/`, `.qwen/skills/`, `.vibe/skills/`, and `.zencoder/skills/`.
 
@@ -77,59 +77,9 @@ npx skills add github.com/george-andraws/coptic-orthodox-ministry/outreach
 
 ### Lesson file structure
 
-Every lesson file should follow this order:
+Use the [lesson structure guide](spiritual-lessons/style-guides/lesson-structure.md) for a teaching lesson and the [guide structure standard](shared-references/bible-study-guide-structure-standard.md) for a Bible-study session. Preserve the approved form of an existing work unless the revision includes a change of format.
 
-```markdown
-# Lesson Title
-
-**Series:** [Series name or "Standalone"]
-**Occasion:** [Lent / Apostles Fast / General / etc.]
-**Prepared by:** [Name or "Anonymous"]
-**Scripture focus:** [Primary passage(s)]
-
----
-
-## Main Burden
-[One short paragraph: what is the core spiritual claim of this lesson?]
-
-## Opening Hook
-[How does the lesson begin? A question, an image, a story?]
-
-## Scriptural and Historical Context
-...
-
-## Main Teaching Sections
-...
-
-## Orthodox Theological Significance
-...
-
-## Patristic Insight
-...
-
-## Old Testament Links / Typology
-...
-
-## Liturgical / Sacramental Connection
-...
-
-## Personal Spiritual Contemplation
-...
-
-## Practical Application
-...
-
-## Conclusion
-...
-
-## Discussion Questions
-1.
-2.
-3.
-
-## Closing Prayer (optional)
-...
-```
+Begin with a clear title and the applicable lesson metadata (series, occasion, preparer and Scripture focus). Let one spiritual burden shape the opening, teaching and response. Use headings that help a reader follow the actual lesson. Patristic quotations, typology, worship, illustrations, discussion and closing prayer belong where they help, not because an outline has a blank. Keep teacher directions separate from reader-facing prose.
 
 ### Series overview file structure
 

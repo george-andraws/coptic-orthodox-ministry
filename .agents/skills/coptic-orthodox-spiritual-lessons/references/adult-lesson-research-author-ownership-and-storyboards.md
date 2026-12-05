@@ -44,7 +44,7 @@ Do not inflate the menu with generic virtues or several rephrasings of the same 
 
 ## Durable research packet
 
-When the lesson author's asks to start, begin, or kick off lesson preparation rather than merely brainstorm in chat, save the research phase as a durable a Markdown knowledge base artifact unless he explicitly asks not to save it. Use the existing series or standalone lesson folder and a descriptive filename ending in `-initial-research.md` or `-research-packet.md`.
+Save a research packet only when the request authorizes saving and the destination is known. Otherwise return the same useful findings in the requested response. If writing a file, use the existing project location and a descriptive filename ending in `-research-packet.md`.
 
 The packet should contain:
 
