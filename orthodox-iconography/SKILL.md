@@ -24,7 +24,11 @@ A halo ordinarily marks a holy person, angel, or divine figure; do not call a ha
 
 Use an icon, map, manuscript, or artwork only when it illuminates the text or doctrine. Name its type clearly: Orthodox icon, Western biblical art, historical map, museum object, or generated teaching aid. An icon may anchor theological reading; Western art may illuminate narrative or emotion but must not be represented as Orthodox iconography.
 
-Record a source page, creator or owner when known, tradition/style, license or rights note, and a short explanation of the visual's teaching value. Prefer Coptic and other Eastern Christian sources where they are relevant; use public-domain or clearly licensed files for reusable publication. Keep slide or teaching directions in a lesson's final teaching guide, not in an image caption.
+Prefer Coptic and other Eastern Christian sources where they are relevant. Give the reader one concrete detail to look for and show how it opens the passage or prayer. For a parallel Gospel or a received liturgical scene, distinguish what the image shows from what the passage on the page actually says. Keep instructions for the teacher out of captions and reader prose.
+
+Credit the exact work and reproduction separately: name the creator, supervising artist, photographer, or holding institution according to their actual roles. An artist's permission or an ancient object's public-domain status does not automatically clear a particular photograph or crop. If reproduction rights remain unclear, give a credited link to the exact source, not a local embed or hotlink.
+
+For an approved placement tied to a quoted phrase, put the visual immediately after the full Scripture block. Move a suitable existing image rather than duplicating it. Keep the caption short, use meaningful alt text, and check the final image or crop for legibility and orientation in the rendered guide. A larger file is not an upgrade unless it depicts the verified work and its reuse is cleared.
 
 Read `references/nicaea-iconography.md` for council-icon cautions, `references/wikimedia-commons-api-visual-source-verification.md` for file-level license verification, and `references/desert-fathers-open-license-visual-sourcing.md` or `references/old-testament-judge-icon-sourcing.md` when applicable. Read `references/shared/orthodox-visual-assets.md` for general visual-source policy.
 

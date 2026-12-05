@@ -92,6 +92,12 @@
       ]
     },
     {
+      "name": "coptic-lectionary-reference",
+      "source": "coptic-lectionary-reference",
+      "mirror_files": ["SKILL.md"],
+      "shared_imports": []
+    },
+    {
       "name": "orthodox-apocalyptic-exegesis",
       "source": "orthodox-apocalyptic-exegesis",
       "mirror_files": [

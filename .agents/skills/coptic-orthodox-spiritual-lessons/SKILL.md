@@ -18,7 +18,7 @@ Do not assume a private vault, calendar, licensed corpus, document service, or d
 ## Before drafting
 
 1. Read `style-guides/lesson-structure.md` and `theology-references/theological-posture.md`.
-2. For a feast, fast, sacrament, or liturgical theme, read `theology-references/liturgical-framework.md` and verify the current local practice from an authoritative church source when timing matters.
+2. For a feast, fast, sacrament, or liturgical theme, read `theology-references/liturgical-framework.md`. For Coptic readings or Synaxarium titles, use `coptic-lectionary-reference` if installed, or consult `@andraws/lectionary-data` and keep the exact occasion and service in view. Verify parish-specific times or customs separately when relevant.
 3. For Fathers or saints, read `references/church-fathers-adult-meeting-lessons.md` and `references/shared/patristic-sources.md`.
 4. For a proposed series, read `references/adult-lesson-research-author-ownership-and-storyboards.md`; establish real dates only when the schedule is supplied or verifiable.
 5. For Beatitudes, Pentecost kneeling prayers, or the Holy Family's entry into Egypt, load the matching reference in `references/`.

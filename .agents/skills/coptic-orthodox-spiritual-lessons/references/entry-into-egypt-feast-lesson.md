@@ -24,7 +24,7 @@ Useful core sentences:
 
 ## Worship connection
 
-Verify the actual occasion, service and appointed reading from an authoritative Coptic service text or edition available to the reader. Do not infer Gregorian dates, tune or readings from an example or from the feast title. Where the verified Liturgy includes Ephesians 2, explain what it contributes: the feast can speak of those who were far off being brought near in Christ rather than becoming a lesson in geography or ethnic pride.
+Check the dated occasion, service, and appointed reference in `@andraws/lectionary-data`, using `coptic-lectionary-reference` when available. Use the relevant service text for exact wording or a specific discrepancy. Do not infer Gregorian dates, tune or readings from an example or from the feast title. Where the verified Liturgy includes Ephesians 2, explain what it contributes: the feast can speak of those who were far off being brought near in Christ rather than becoming a lesson in geography or ethnic pride.
 
 ## Patristic anchors
 

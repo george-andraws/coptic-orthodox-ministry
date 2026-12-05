@@ -13,7 +13,7 @@ This repo contains:
 - **Style guides** for lesson structure, tone, source confidence, iconography, and ministry communication
 - **Shared references** for patristic sourcing, Coptic Orthodox source discovery, licensed Bible-library research, and visual asset usage
 
-Canonical authored skill files live in the seven package source directories declared in [`skill-packages.json`](skill-packages.json). Edit common standards in [`shared-references/`](shared-references/) and keep the passive package copies byte-identical. Generated bundles, [`.agents/skills/`](.agents/skills/) mirrors and alias symlinks are rebuilt from the manifest; do not edit them directly.
+Canonical authored skill files live in the package source directories declared in [`skill-packages.json`](skill-packages.json). Edit common standards in [`shared-references/`](shared-references/) and keep the passive package copies byte-identical. Generated bundles, [`.agents/skills/`](.agents/skills/) mirrors and alias symlinks are rebuilt from the manifest; do not edit them directly.
 
 The repository intentionally does not use `skills-lock.json`: these local package mirrors are generated build artifacts, not independently installed dependencies. External users can still install any top-level skill through `npx skills add` as shown below.
 
@@ -55,12 +55,15 @@ Supporting skills and portable reference packages:
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/orthodox-biblical-explanation
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/orthodox-apocalyptic-exegesis
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/orthodox-iconography
+npx skills add github.com/george-andraws/coptic-orthodox-ministry/coptic-lectionary-reference
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/orthodox-shared-references
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/exact-scripture-speaker-ledger
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/outreach
 ```
 
 Each install target includes its reusable instructions and bundled references. The tools, editions, and site-specific material needed to apply them may not be available. The public packages deliberately leave out personal vault paths, calendars, document IDs, delivery channels and private production workflows.
+
+The lectionary skill uses the separately published [`@andraws/lectionary-data`](https://www.npmjs.com/package/@andraws/lectionary-data) for readings and Synaxarium titles. It does not bundle the dataset or replace a fuller local production skill.
 
 The skills will be available to compatible AI coding agents automatically.
 
@@ -97,6 +100,7 @@ coptic-orthodox-ministry/
 │
 ├── orthodox-biblical-explanation/   ← canonical passage-exegesis support skill
 ├── orthodox-iconography/            ← canonical iconography and visual theology skill
+├── coptic-lectionary-reference/      ← readings, occasions, and Synaxarium lookup skill
 ├── orthodox-apocalyptic-exegesis/    ← canonical apocalyptic Scripture support skill
 ├── orthodox-shared-references/       ← portable shared standards reference package
 ├── exact-scripture-speaker-ledger/   ← byte-exact Scripture quotation ledger skill

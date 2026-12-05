@@ -12,6 +12,7 @@ PUBLIC_PACKAGE_NAMES = {
     "coptic-orthodox-spiritual-lessons",
     "orthodox-biblical-explanation",
     "orthodox-iconography",
+    "coptic-lectionary-reference",
     "orthodox-apocalyptic-exegesis",
     "orthodox-shared-references",
     "exact-scripture-speaker-ledger",

@@ -25,6 +25,8 @@ Read `references/shared/patristic-sources.md`, `references/shared/patristic-sour
 
 Cite Scripture and primary sources precisely. Do not invent quotations, universalize one Father's opinion as consensus, or imply access to a licensed library or private corpus that is not available in the current task.
 
+When worship placement matters, use `coptic-lectionary-reference` if installed, or check the occasion, service and appointed reference in `@andraws/lectionary-data`. Explain what the hearer can notice in the verified selection; distinguish a biblical or prayer echo from a direct appointment. Do not add a worship section just to report that no placement was verified.
+
 ## Guide structure
 
 A short passage question deserves a direct answer, not a miniature study guide. For an actual new or structurally migrated guide, follow `references/shared/bible-study-guide-structure-standard.md`; preserve approved form in a bounded revision. Read `references/shared/bible-study-quality-contract.md` before writing guide prose or judging readiness. Use `examples/1-kings-13-example.md` as an example of care, not a template or edition authority.
