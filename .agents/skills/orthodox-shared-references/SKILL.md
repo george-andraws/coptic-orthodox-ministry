@@ -24,3 +24,11 @@ This is a passive, portable reference library. It does not replace a primary les
 - `references/coptic-treasures-source-map.md`: discover Coptic Orthodox sources while respecting their terms and copyright.
 
 Do not assume access to private repositories, local databases, personal schedules, licensed software, cloud documents, or delivery services. Do not redistribute licensed materials. Public output should preserve sources, uncertainty, and reusable Markdown rather than private production machinery.
+
+## Additional study aids
+
+- [St. John Chrysostom: Church as Hospital, Not Courtroom](references/chrysostom-church-as-hospital.md)
+- [Narrative-literary prose for Orthodox Bible studies](references/narrative-literary-bible-study-prose.md)
+- [NT revision: spiritual depth and modern engagement](references/nt-publication-ready-spiritual-depth-and-engagement.md)
+- [Holy Pascha readings, rites and Fathers](references/pascha-readings-rites-fathers-source-map.md)
+- [Study review exercises](references/bible-study-skill-golden-evals.md)

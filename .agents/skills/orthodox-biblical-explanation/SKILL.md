@@ -38,3 +38,10 @@ Before revising an existing explanation, read the whole piece, preserve its appr
 Interpret within the received Coptic confession. Distinguish wider Christian exegetical witnesses from authorities normative for Coptic doctrine, and seek qualified Coptic theological review for sensitive formulations. Let the passage call for repentance, consolation, lament, praise, endurance, or plain explanation. Do not claim knowledge of hidden motives, and do not treat illness, disability, suffering, or injury as evidence of chosen sin.
 
 Use `orthodox-apocalyptic-exegesis` for Revelation, Daniel, Ezekiel's visions, the Olivet discourse, or other apocalyptic texts. Use the adult-lesson skill when the primary deliverable is a meeting lesson or announcement. Keep project-specific publishing, audio, document-sync, and local knowledge-base procedures out of this portable skill.
+
+## Detailed guidance
+
+For a fuller treatment, consult [Passage study and close reading](references/field-guide.md). Choose the relevant examples for the requested subject.
+
+- [Psalm 91 / LXX 90 and the temptation of Christ revision pattern](references/psalm-91-temptation-of-christ-revision.md)
+- [Close reading by book](references/book-study-examples.md)

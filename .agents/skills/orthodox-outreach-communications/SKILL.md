@@ -82,3 +82,9 @@ Before finalizing:
 - Are dates/times/budget/training claims concrete and accurate?
 - Can people participate even if they cannot attend in person?
 - Does the close invite action with confidence?
+
+## A short post-liturgy update
+
+For a ministry of mercy, begin with Matthew 25 and name the neighbor the congregation serves. Explain what changed since the last update. Give only confirmed dates, training arrangements and approved public figures. Keep personal histories and internal discussions out of the announcement.
+
+Offer distinct ways to participate through prayer, giving, preparation or visiting. Close with one clear invitation and a contact method approved for publication. Prepare a shorter version that preserves the Scripture, the invitation and the next step in case time runs short.

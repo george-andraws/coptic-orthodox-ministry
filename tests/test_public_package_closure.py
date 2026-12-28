@@ -13,6 +13,7 @@ PUBLIC_PACKAGE_NAMES = {
     "orthodox-biblical-explanation",
     "orthodox-iconography",
     "neo-coptic-artwork",
+    "orthodox-outreach-communications",
     "coptic-lectionary-reference",
     "orthodox-apocalyptic-exegesis",
     "orthodox-shared-references",
@@ -29,6 +30,19 @@ PRIVATE_MARKERS = {
 
 
 class PublicPackageClosureTest(unittest.TestCase):
+    def test_only_audio_includes_local_workflow_instructions(self) -> None:
+        packages = {package["name"] for package in MANIFEST["packages"]}
+        self.assertEqual(packages - PUBLIC_PACKAGE_NAMES, {"bible-study-audio-ops"})
+
+    def test_audio_install_contains_all_source_files(self) -> None:
+        source = REPO_ROOT / "bible-study-audio-ops"
+        mirror = REPO_ROOT / MANIFEST["mirror_root"] / source.name
+        for path in source.rglob("*"):
+            if not path.is_file() or "__pycache__" in path.parts or path.name == ".DS_Store":
+                continue
+            with self.subTest(file=path.relative_to(source)):
+                self.assertEqual(path.read_bytes(), (mirror / path.relative_to(source)).read_bytes())
+
     def test_public_packages_have_all_declared_inputs(self):
         packages = {
             package["name"]: package

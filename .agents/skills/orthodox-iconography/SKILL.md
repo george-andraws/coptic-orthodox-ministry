@@ -39,3 +39,12 @@ Limit visual research and asset changes to the authorized task. A prose-only rev
 ## Response standard
 
 Lead with the direct identification. Name the visual evidence and uncertainty. Explain theology only after the viewer understands what is shown. Do not claim private research tools, local asset paths, or reuse rights that have not been verified.
+
+## Detailed guidance
+
+For a fuller treatment, consult [Identifying and interpreting sacred images](references/field-guide.md). Choose the relevant examples for the requested subject.
+
+- [Desert Fathers open-license visual sourcing](references/desert-fathers-open-license-visual-sourcing.md)
+- [Generated Orthodox-Style Cover Art](references/generated-orthodox-cover-art.md)
+- [Gospel CopticIconography.com Sourcing Pattern](references/gospel-copticiconography-sourcing.md)
+- [Wikimedia Commons API visual source verification](references/wikimedia-commons-api-visual-source-verification.md)

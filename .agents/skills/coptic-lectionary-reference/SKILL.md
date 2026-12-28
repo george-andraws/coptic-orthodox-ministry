@@ -27,3 +27,12 @@ For a specific omission or a reproducible discrepancy, consult the relevant prim
 Example: “At the Eleventh Hour of Good Friday, Exodus 12:1–14 recounts the first Passover. Listen for what the households do with the lamb and its blood. Then hear that story as you stand with the Church at the Cross.” The appointment in this example is documented in `@andraws/lectionary-data` 1.3.13 from a retained Coptic Reader witness; the last sentence is an invitation, not a claim about the history of the appointment.
 
 When reusing the dataset, follow its attribution: “Coptic lectionary data from Light and Logos (andraws.net), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).”
+
+## Detailed guidance
+
+For a fuller treatment, consult [Reading assignments and liturgical context](references/field-guide.md). Choose the relevant examples for the requested subject.
+
+- [Obadiah: Synaxarium commemoration vs lectionary reading](references/obadiah-synaxarium-not-lectionary-reading.md)
+- [Wisdom of Solomon Pascha-reading lookup precedent](references/wisdom-of-solomon-pascha-readings.md)
+- [Lamentations in Holy Pascha Lookup Note](references/lamentations-holy-pascha-placements.md)
+- [Source-clock and archived Sunday qualification](references/source-clock-and-archived-sunday-qualification.md)

@@ -83,7 +83,7 @@ State the original term, transliteration, ordinary sense, occurrence pattern, an
 
 ## Writing pattern
 
-These are interpretive moves, not a compulsory heading inventory. Follow the shared guide-structure standard; omit irrelevant apparatus and non-applicability placeholders. A strong guide usually includes:
+These are interpretive moves, not a compulsory heading inventory. Preserve the approved guide form and follow the shared guide-structure standard; omit irrelevant apparatus and non-applicability placeholders. A strong guide usually includes:
 
 1. **Passage-native opening:** a concrete action or reversal from the vision.
 2. **Literary explanation:** what John, Daniel, Ezekiel, Christ, or Paul actually sees and says.

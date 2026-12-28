@@ -53,3 +53,14 @@ For short ministry announcements, lead with the spiritual reason for service, st
 ## Publication safety
 
 Do not embed private paths, vault conventions, personal schedules, contact details, document IDs, provider credentials, voice settings, costs, or delivery instructions in public lesson material. Replace environment-specific procedures with portable Markdown and clearly named source categories.
+
+## Detailed guidance
+
+For a fuller treatment, consult [Adult lesson preparation](references/field-guide.md). Choose the relevant examples for the requested subject.
+
+- [Basil the Great Lesson Notes](references/basil-the-great-lesson-notes.md)
+- [St. Cyril of Alexandria Lesson Notes](references/cyril-alexandria-lesson-notes.md)
+- [St. Ephrem the Syrian Lesson Notes](references/ephrem-the-syrian-lesson-notes.md)
+- [Gregory the Theologian and Constantinople 381 Context](references/gregory-constantinople-381-context.md)
+- [Gregory of Nyssa Lesson Notes](references/gregory-of-nyssa-lesson-notes.md)
+- [St. John Chrysostom Lesson Notes](references/john-chrysostom-lesson-notes.md)

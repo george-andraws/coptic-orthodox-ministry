@@ -30,7 +30,14 @@
         "style-guides/lesson-structure.md",
         "style-guides/whatsapp-promo.md",
         "theology-references/liturgical-framework.md",
-        "theology-references/theological-posture.md"
+        "theology-references/theological-posture.md",
+        "references/field-guide.md",
+        "references/basil-the-great-lesson-notes.md",
+        "references/cyril-alexandria-lesson-notes.md",
+        "references/ephrem-the-syrian-lesson-notes.md",
+        "references/gregory-constantinople-381-context.md",
+        "references/gregory-of-nyssa-lesson-notes.md",
+        "references/john-chrysostom-lesson-notes.md"
       ],
       "shared_imports": [
         "patristic-sources.md",
@@ -55,7 +62,10 @@
       "source": "orthodox-biblical-explanation",
       "mirror_files": [
         "SKILL.md",
-        "examples/1-kings-13-example.md"
+        "examples/1-kings-13-example.md",
+        "references/field-guide.md",
+        "references/psalm-91-temptation-of-christ-revision.md",
+        "references/book-study-examples.md"
       ],
       "shared_imports": [
         "patristic-sources.md",
@@ -72,7 +82,9 @@
         "bible-study-quality-contract.md",
         "spiritually-edifying-exegesis-voice-standard.md",
         "historical-precedent-use-policy.md",
-        "accordance-and-licensed-bible-library-research.md"
+        "accordance-and-licensed-bible-library-research.md",
+        "narrative-literary-bible-study-prose.md",
+        "nt-publication-ready-spiritual-depth-and-engagement.md"
       ]
     },
     {
@@ -83,7 +95,10 @@
         "references/nicaea-iconography.md",
         "references/wikimedia-commons-api-visual-source-verification.md",
         "references/desert-fathers-open-license-visual-sourcing.md",
-        "references/old-testament-judge-icon-sourcing.md"
+        "references/old-testament-judge-icon-sourcing.md",
+        "references/field-guide.md",
+        "references/generated-orthodox-cover-art.md",
+        "references/gospel-copticiconography-sourcing.md"
       ],
       "shared_imports": [
         "patristic-sources.md",
@@ -94,8 +109,17 @@
     {
       "name": "coptic-lectionary-reference",
       "source": "coptic-lectionary-reference",
-      "mirror_files": ["SKILL.md"],
-      "shared_imports": []
+      "mirror_files": [
+        "SKILL.md",
+        "references/field-guide.md",
+        "references/obadiah-synaxarium-not-lectionary-reading.md",
+        "references/wisdom-of-solomon-pascha-readings.md",
+        "references/lamentations-holy-pascha-placements.md",
+        "references/source-clock-and-archived-sunday-qualification.md"
+      ],
+      "shared_imports": [
+        "pascha-readings-rites-fathers-source-map.md"
+      ]
     },
     {
       "name": "orthodox-apocalyptic-exegesis",
@@ -144,7 +168,12 @@
         "references/patristic-sources.md",
         "references/patristic-sourcing-policy.md",
         "references/source-confidence.md",
-        "references/spiritually-edifying-exegesis-voice-standard.md"
+        "references/spiritually-edifying-exegesis-voice-standard.md",
+        "references/chrysostom-church-as-hospital.md",
+        "references/narrative-literary-bible-study-prose.md",
+        "references/nt-publication-ready-spiritual-depth-and-engagement.md",
+        "references/pascha-readings-rites-fathers-source-map.md",
+        "references/bible-study-skill-golden-evals.md"
       ],
       "shared_imports": []
     },

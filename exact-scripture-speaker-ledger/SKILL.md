@@ -17,3 +17,7 @@ license: CC-BY-4.0
 - When an electronic Scripture chapter itself has missing labels or merged clauses, inspect the publisher's separately hosted addition or canticle and an independent opened witness before repairing. Preserve exact source verse labels and wording, distinguish content-based target crosswalks from printed coordinates, and disclose reordered units. For Brenton Daniel, keep the adopted 5:30 / 6:29 boundary separate from witnesses using 5:31 / 6:28; the standalone Prayer of Azarias can supply Song wording absent from a continuous Daniel 3 page. Verify both the unrepaired source inventory and the repaired composite, and never certify a composite as a verbatim single-source chapter.
 
 Keep the ledger source-neutral: do not include local absolute paths, account identifiers, or private repository metadata.
+
+## Split passages
+
+When splitting a guide across scenes or chapters, freeze the original hash first and compare both the ordered verse-ID/payload records and the exact concatenated nonempty blockquote payload bytes across successors. A heading ending in a lettered verse can conceal the next half-verse inside its Scripture block; relocate that continuation without duplicating it or inventing a second verse marker, and preserve the original intervening space explicitly.
