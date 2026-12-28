@@ -317,7 +317,13 @@
         "scripts/test_reviewed_vtt.py",
         "scripts/test_written_units.py",
         "scripts/written_units.py",
-        "templates/local-pronunciation-repair-evidence.md"
+        "templates/local-pronunciation-repair-evidence.md",
+        "references/conservation-revisions.v2.json",
+        "references/operating-rules.md",
+        "references/provider-and-caption-rules.md",
+        "references/review-alignment.md",
+        "references/review-recovery.md",
+        "scripts/test_audio_release.py"
       ],
       "shared_imports": []
     }

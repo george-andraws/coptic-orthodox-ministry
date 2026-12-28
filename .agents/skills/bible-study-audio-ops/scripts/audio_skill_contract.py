@@ -181,7 +181,7 @@ def _verify_moves(root):
                     raw[:b].count(b'\n') + (not raw[:b].endswith(b'\n'))]):
             raise ValueError('Concurrent-addition active destination changed')
 
-def verify_coverage(root=ROOT, require_qualified=True):
+def verify_historical(root=ROOT, require_qualified=True):
     """Authenticate history, explicit modern deltas, and a reviewed frozen package.
 
     The overlay is reviewed release input, not an auto-refreshable cache. Its
@@ -279,15 +279,90 @@ def verify_coverage(root=ROOT, require_qualified=True):
             'parent_qualification_pending': holds, 'promotion_approved': False}
 
 
+HISTORICAL_ROOT = Path.home() / '.hermes/audio_cache/narration-skill-qualified-20261105/candidate'
+RELEASE_PIN = '83d9badc464502ce131691e897188dfeee5c727d8bdcfd56331611a390e5968e'
+DIAGNOSIS = '9f1495b1ea51cc2924b634a383c7a68b6d68c851968c95a1a95da18d45085e15'
+
+
+def release_digest(path: Path, relative: str) -> str:
+    raw = path.read_bytes()
+    if relative == 'scripts/audio_skill_contract.py':
+        # A verifier cannot include its own release digest in the pinned bytes.
+        assignment = f"RELEASE_PIN = '{RELEASE_PIN}'".encode()
+        if raw.count(assignment) != 1:
+            raise ValueError('Release pin changed')
+        raw = raw.replace(assignment, b"RELEASE_PIN = 'PENDING'")
+    return _digest(raw)
+
+
+def verify_portable(root: Path = ROOT) -> dict:
+    """Check installed policy and content independently of the owner's archives."""
+    root = root.resolve()
+    ledger = 'references/conservation-revisions.json'
+    raw = (root / ledger).read_bytes()
+    if _digest(raw) != RELEASE_PIN:
+        raise ValueError('Release authorization changed')
+    release = json.loads(raw)
+    prior = json.loads((root / 'references/conservation-revisions.v2.json').read_bytes())
+    mapping = json.loads((root / 'references/conservation-map.json').read_bytes())
+    for block in mapping['blocks']:
+        relative = block['home']
+        if relative not in release['current_files']:
+            raise ValueError('Unknown conservation destination')
+        content = (root / relative).read_text()
+        start, end = block['begin'], block['end']
+        if content.count(start) != 1 or content.count(end) != 1:
+            raise ValueError('Missing or duplicate conservation block markers')
+        retained = content.split(start, 1)[1].split(end, 1)[0]
+        expected = prior['baseline_blocks'][block['id']]
+        if block['id'] == 'A285-A313':
+            expected = DIAGNOSIS
+        if _digest(retained.encode()) != expected:
+            raise ValueError('Original text not conserved: ' + block['id'])
+
+    for path in root.rglob('*'):
+        if path.is_symlink():
+            raise ValueError(f'Unexpected link: {path}')
+        if not path.is_file() or '__pycache__' in path.parts or path.suffix == '.pyc':
+            continue
+        relative = path.relative_to(root).as_posix()
+        if relative != ledger and relative not in release['current_files']:
+            raise ValueError('Unexpected release file: ' + relative)
+    for relative, expected in release['current_files'].items():
+        if release_digest(root / relative, relative) != expected:
+            raise ValueError('Unapproved current file drift: ' + relative)
+    groups = json.loads((root / 'references/routing-contract.json').read_bytes())['groups']
+    for paths in groups.values():
+        for relative in paths:
+            if relative not in release['current_files']:
+                raise ValueError('Untracked route: ' + relative)
+    return dict(revision=release['revision'], structural_valid=True,
+                historical_verified=False, promotion_approved=False)
+
+
+def verify_coverage(root: Path = ROOT, require_qualified: bool = True) -> dict:
+    root = root.resolve()
+    current = verify_portable(root)
+    ledger = 'references/conservation-revisions.json'
+    if (HISTORICAL_ROOT / ledger).read_bytes() != (root / 'references/conservation-revisions.v2.json').read_bytes():
+        raise ValueError('Historical release identity changed')
+    history = verify_historical(HISTORICAL_ROOT, require_qualified)
+    return {**history, **current, 'historical_revision': history['revision'],
+            'historical_verified': True}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--manifest', type=Path)
     mode.add_argument('--coverage', action='store_true')
     mode.add_argument('--provenance', action='store_true', help='Inspect structure and exact pending deltas; never grants promotion')
+    mode.add_argument('--portable', action='store_true', help='Verify the installed release without historical archives')
     args = parser.parse_args()
     try:
-        if args.coverage or args.provenance:
+        if args.portable:
+            result = verify_portable()
+        elif args.coverage or args.provenance:
             result = verify_coverage(require_qualified=not args.provenance)
         elif args.manifest:
             result = route(json.loads(args.manifest.read_text()), json.loads((ROOT/'references/routing-contract.json').read_text()))

@@ -16,7 +16,9 @@
       "references/spoken-scripture-refs-and-debreath.md",
       "references/final-text-to-tts-handoff.md",
       "references/voice-cast-registry-discipline.md",
-      "references/workflow-performance.md"
+      "references/workflow-performance.md",
+      "references/operating-rules.md",
+      "references/provider-and-caption-rules.md"
     ],
     "generation": [
       "references/workflow-batch-resume.md"
@@ -116,7 +118,11 @@
     ],
     "audio_only": [
       "references/audio-only-review.md",
-      "references/baseline-operation-gates.md"
+      "references/baseline-operation-gates.md",
+      "references/operating-rules.md",
+      "references/provider-and-caption-rules.md",
+      "references/review-recovery.md",
+      "references/review-alignment.md"
     ],
     "audio_repair": [
       "references/workflow-repair-stt.md",
@@ -299,7 +305,7 @@
     "content_plus_audio"
   ],
   "audio_only_profile": {
-    "note": "Optional review_scope=audio_only: approved source and accepted cast/edition are a frozen baseline. Replaces the content-design baseline with one self-contained gate reference; operation, provider, bed, batch, cloud, delivery and publication branches stay additive and every authorization/mix/parallel check is unchanged.",
+    "note": "Optional review_scope=audio_only: approved source and accepted cast/edition are a frozen baseline. Replaces the content-design baseline with a mandatory review reference set; operation, provider, bed, batch, cloud, delivery and publication branches stay additive and every authorization/mix/parallel check is unchanged.",
     "baseline": [
       "audio_only"
     ],

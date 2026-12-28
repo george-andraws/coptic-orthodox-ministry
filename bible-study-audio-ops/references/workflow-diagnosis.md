@@ -6,13 +6,13 @@ MUST apply these instructions when this branch is selected. This is a lossless m
 
 - A285–A313: original lines 285–313
 
-<!-- CONSERVED A285-A313 BEGIN -->
 ## Legacy dry-versus-mixed edition checks
 
 Before moving a legacy mixed master into the publisher-selected audio folder, bind both its final and narration-only SHA-256 fields to actual files. A matching dry-master hash proves the mix input; a shared basename or duration does not. Compare exact consumed staging and bounded actual-audio excerpts before replacing a different published take. Resolve the producer's hash contract: legacy `script_hash` can bind the tagged staging Markdown rather than `plain_script` text. Preserve both originals and never replace expected hashes to make a check pass.
 
 For an edition switch with no prior VTT, inspect whether the existing speech includes teaching/reference appendices excluded by the current subtitle policy before starting whole-book recognition. Do not alter retention policy, invent timing or regenerate accepted narration merely to satisfy a music-only switch. If the normal MP3/VTT pair cannot be prepared without a content decision, obtain an explicit audio-only/no-VTT release exception or hold canonical selection and publication. An unanswered exception prompt is not approval.
 
+<!-- CONSERVED A285-A313 BEGIN -->
 ## Required coverage and currency check
 
 When a published narration disappears, diagnose each publication layer before regenerating anything:

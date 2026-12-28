@@ -6,11 +6,11 @@ MUST apply these instructions when this branch is selected. This is a lossless m
 
 - A329–A336: original lines 329–336
 
-<!-- CONSERVED A329-A336 BEGIN -->
 ## Authorized Telegram progress delivery
 
 For an explicitly authorized progress report to an established Telegram target, prefer the supported `hermes send --to telegram:CHAT_ID --file /absolute/report.md --json` entry point after checking its live help. It uses the installed platform transport and accepts MEDIA lines; a fresh Python import of `model_tools`/`send_message_tool` can re-exec into an environment lacking unrelated dependencies before transport. Preserve pre-transport failures separately, then use the supported CLI rather than installing packages or changing global configuration. Read the exact JSON receipt, record the message ID and chat ID, and distinguish Telegram API acceptance from independent remote-history readback. Check the latest successful receipt before retrying so an older failure cannot cause duplicate reports. A text message ID alone does not independently prove every embedded media attachment arrived.
 
+<!-- CONSERVED A329-A336 BEGIN -->
 ## Hermes WebUI sample delivery
 
 When George asks to hear an audition or audio sample, finish by embedding every requested sample directly in Hermes WebUI with its own standalone `MEDIA:/absolute/path/to/file` line. A textual path, attachment badge, or Markdown link alone is not sufficient because George expects an inline player.

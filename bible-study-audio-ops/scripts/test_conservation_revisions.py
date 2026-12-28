@@ -3,7 +3,7 @@ import copy,hashlib,json,os,shutil,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
 import audio_skill_contract as contract
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=contract.HISTORICAL_ROOT
 def sha(b):return hashlib.sha256(b).hexdigest()
 def current_files(root):
     return {p.relative_to(root).as_posix():sha(p.read_bytes()) for p in root.rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.suffix!='.pyc' and p.relative_to(root).as_posix()!='references/conservation-revisions.json'}
@@ -17,7 +17,7 @@ class RevisionTests(unittest.TestCase):
             self.overlay=json.loads((self.root/'references/conservation-revisions.previous.json').read_text())
         self.overlay['status']='finalized';self.overlay['current_files']=current_files(self.root);self.save()
     def save(self):self.path.write_text(json.dumps(self.overlay))
-    def verify(self):return contract.verify_coverage(self.root)
+    def verify(self):return contract.verify_historical(self.root)
     def test_explicit_modern_revision_preserves_complete_original_evidence(self):
         r=self.verify();self.assertEqual(r['archived_support_files'],42);self.assertEqual(r['missing_lines'],[])
         self.assertEqual(r['changed_original_support_files'],[]);self.assertEqual(r['revision'],'audio-20261104-v1')

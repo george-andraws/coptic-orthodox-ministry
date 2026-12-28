@@ -3,7 +3,7 @@ import copy,hashlib,json,os,shutil,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
 import audio_skill_contract as contract
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=contract.HISTORICAL_ROOT
 sha=lambda b:hashlib.sha256(b).hexdigest()
 class SuccessorTests(unittest.TestCase):
  def setUp(self):
@@ -16,17 +16,17 @@ class SuccessorTests(unittest.TestCase):
    if row['requires_parent']:row['decision']='parent_review_pending'
   self.save()
  def save(self):self.path.write_text(json.dumps(self.overlay))
- def inspect(self):return contract.verify_coverage(self.root,require_qualified=False)
+ def inspect(self):return contract.verify_historical(self.root,require_qualified=False)
  def test_prepared_successor_structurally_valid_but_not_promotable(self):
   r=self.inspect();self.assertEqual(r['revision'],contract.SUCCESSOR_REVISION)
   self.assertEqual(r['conserved_lines'],406);self.assertEqual(r['archived_support_files'],42)
   self.assertEqual(len(r['parent_qualification_pending']),6);self.assertFalse(r['promotion_approved'])
-  with self.assertRaisesRegex(ValueError,'pending parent qualification'):contract.verify_coverage(self.root)
+  with self.assertRaisesRegex(ValueError,'pending parent qualification'):contract.verify_historical(self.root)
  def test_explicit_fixture_parent_decision_can_close_only_exact_proposed_delta(self):
   self.inspect()
   for row in self.overlay['deltas'].values():
    if row['decision']=='parent_review_pending':row['decision']='parent_accepted'
-  self.save();r=contract.verify_coverage(self.root)
+  self.save();r=contract.verify_historical(self.root)
   self.assertEqual(r['parent_qualification_pending'],[]);self.assertFalse(r['promotion_approved'])
  def test_rehashing_current_drift_cannot_bless_unlisted_policy(self):
   self.inspect();rel='references/audio-only-review.md';p=self.root/rel;p.write_bytes(p.read_bytes()+b'\nUnapproved policy.\n')

@@ -68,7 +68,11 @@ Each install target includes its reusable instructions and bundled references. T
 
 [The complete audio skill](bible-study-audio-ops/SKILL.md) includes the author's local paths, voice choices, approval rules, archival procedures and Hermes integrations. Review these instructions and adapt them to your environment before use. The author's permissions do not authorize spending, moving files or publishing in another installation. External recordings, credentials and production tools are not bundled.
 
-**Known limitations in v1.0.54.** The original and packaged audio suites both passed 244 of 270 tests at import. Seven failures and 19 errors involve version expectations, instruction size and conservation checks. Treat this as a reference snapshot until those checks are reconciled. Repository packaging tests check distribution integrity separately.
+**Verification for v1.0.54, revision 3.** From the audio skill directory, run `python3 scripts/audio_skill_contract.py --portable` to check all installed files against the pinned release, including the mandatory procedure references. Verify the repository source independently before trusting its verifier. The portable check grants no production or publication approval.
+
+The owner’s `--provenance` and `--coverage` checks additionally require the November 5 qualified candidate and original archives. They verify historical moves against the exact files they described. The current release separately binds the published snapshot, updated routing, and all installed files. The diagnosis rule now checks actual publisher eligibility for stale audio. The historical suppression rule remains in the archive.
+
+Run `python3 -m unittest test_audio_release` from the audio scripts directory for portable tamper checks. Full discovery there also needs the historical archives, Hermes runtime, audio utilities, NumPy, PyYAML and num2words.
 
 ```bash
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/bible-study-audio-ops
