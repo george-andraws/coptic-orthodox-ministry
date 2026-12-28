@@ -62,7 +62,17 @@ npx skills add github.com/george-andraws/coptic-orthodox-ministry/exact-scriptur
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/outreach
 ```
 
-Each install target includes its reusable instructions and bundled references. The tools, editions, and site-specific material needed to apply them may not be available. The public packages deliberately leave out personal vault paths, calendars, document IDs, delivery channels and private production workflows.
+Each install target includes its reusable instructions and bundled references. The tools, editions, and site-specific material needed to apply them may not be available. Except for the audio workflow below, the portable skill packages omit personal vault paths, calendars, document IDs, delivery channels and private production workflows.
+
+### Bible Study Audio Operations
+
+[The complete audio skill](bible-study-audio-ops/SKILL.md) includes the author's local paths, voice choices, approval rules, archival procedures and Hermes integrations. Review these instructions and adapt them to your environment before use. The author's permissions do not authorize spending, moving files or publishing in another installation. External recordings, credentials and production tools are not bundled.
+
+**Known limitations in v1.0.54.** The original and packaged audio suites both passed 244 of 270 tests at import. Seven failures and 19 errors involve version expectations, instruction size and conservation checks. Treat this as a reference snapshot until those checks are reconciled. Repository packaging tests check distribution integrity separately.
+
+```bash
+npx skills add github.com/george-andraws/coptic-orthodox-ministry/bible-study-audio-ops
+```
 
 The lectionary skill uses the separately published [`@andraws/lectionary-data`](https://www.npmjs.com/package/@andraws/lectionary-data) for readings and Synaxarium titles. It does not bundle the dataset or replace a fuller local production skill.
 
@@ -100,6 +110,7 @@ coptic-orthodox-ministry/
 │   └── standalone/                  ← single topical lessons
 │
 ├── orthodox-biblical-explanation/   ← canonical passage-exegesis support skill
+├── bible-study-audio-ops/           ← narration, repair, captions and verification
 ├── neo-coptic-artwork/              ← neo-Coptic paintings, teaching visuals and OBS style references
 ├── orthodox-iconography/            ← canonical iconography and visual theology skill
 ├── coptic-lectionary-reference/      ← readings, occasions, and Synaxarium lookup skill

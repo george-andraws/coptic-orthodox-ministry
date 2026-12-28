@@ -1,0 +1,458 @@
+{
+  "original_sha256": "067488437de0b496291a2faa83285ea312c1895bf90399d0c6172f9e47259e69",
+  "original_line_count": 406,
+  "original_path": "/Users/ga/.hermes/audio_cache/audio-skill-refactor-20260929/original/SKILL.md",
+  "original_support_hashes": {
+    "SKILL.md": "067488437de0b496291a2faa83285ea312c1895bf90399d0c6172f9e47259e69",
+    "references/published-corpus-missing-audio-audit.md": "2d61f0f22886b466fa86310b8f6236852a1609c090c6b9fa844d0645762f17a8",
+    "references/selective-audio-revision-verse-labels-and-pacing.md": "50923bff0e00017ae79b2231e71f2d4744eabea96191b19af2f3806547461d6d",
+    "references/john-sessions-3-5-production-routing-2026-08-18.md": "ae12f978fd568096dacc1c574c1981aa01e6aa0e7f35d8bb67cfbe781e97b167",
+    "references/openai-api-vs-chatgpt-voice-tts-rights-and-billing.md": "84f825c1429866e12c745e2cf0ec4f2580dd44ef948bccde33e73242bcf9f558",
+    "references/multi-character-scripture-casting-and-auditions.md": "494d16680029232c1287e30990e4d06788a37b52e5a762cafa8065452c5a448c",
+    "references/john-sessions-3-7-production-and-publication-2026-08-18.md": "2834ef9923fcc3b7db9403718982779f1eb90b4c9fd24c9e5542ee992e9dfef3",
+    "references/legacy-audio-recovery-and-frontmatter.md": "8433342be0a796c8973111226e26d06491bc415bd656df3ea5e954633d768034",
+    "references/john-nt-cast-locks-2026-08-18.md": "1233f20b03a3c9f62185f0367a9479f000fdaef6efba6317abdb7adab03b326a",
+    "references/reverent-spoken-word-sound-design-and-mastering.md": "de21dc0a759e8b275e4cb2920b1ab43a46eb1b7f7280cf65ab2f3537b08787ed",
+    "references/kings-chronicles-overview-grok-joshua-audio.md": "2d560c362162032e28244251e3a5ce419b75d121319ed621f6b0efc47d94c708",
+    "references/old-testament-character-cast-retrofit.md": "2bf9f06ea6a60f95163f08e7842b4aeee60828b9f5cd3ecd96063afa8e9f4e41",
+    "references/narration-webvtt.md": "9dbd926956d2b04549f1a7a061b7150e6d52f974178a66f1eafa68c9a04a5c1d",
+    "references/stale-audio-policy-regeneration.md": "fddb97d647f694ce4ae0b69d0e18cff6a7b05356c88535f540d3ab05938d5a11",
+    "references/grok-tts-preflight-and-credit-gate.md": "cbe09099743edea6850a8181e517c179e7f13d32aaa3cfbfa1ee31bfd0907db2",
+    "references/parallel-grok-batch-and-watcher-pattern.md": "18f12aa8ba119f0f67ab36dcae9eaaa9103c813cec5f43a3bdbc74519f4b4ed8",
+    "references/obsidian-audio-production-artifact-migration.md": "e1c0579dfc2d6f837db5fba850aca5e60bbd1501bb3598aa836cd6753a121dcd",
+    "references/dual-voice-grok-lesson-audio-and-pcm-mix.md": "96a4f9827d39b74d365a192dbbc14c0e13a1beb835ad685452d5ce22004d5df5",
+    "references/split-chapter-grok-psalms-tts-audio.md": "289e5a2e77155744e70fe172d673c744fb4f2c90c734223949255a81efb325bc",
+    "references/direct-dialogue-narrative-frame-segmentation.md": "3e4524dfc9022e5bda56d8466847467dac9edf0ba3e55a91f56b1327f6afa25c",
+    "references/mixed-provider-three-voice-dry-audio.md": "596933762d16a1c007a25370b03272623ea7f794596cc86a7d0f8ff7b1d4ac8e",
+    "references/xai-oauth-openrouter-gemini-cast-auditions.md": "6dbc7da9ead96b71136c3c60b4fb12c8d9ec916a700c5bd737402a5549aaeb22",
+    "references/prophetic-book-speaker-routing.md": "451ad38d828d22ceef983debdf05b25e7ee0e2521422871bad912dffccfdda3e",
+    "references/joshua-bed-grok-audio-for-book-batches.md": "277c67538873d3271136fea817b632affb0792c36a625499876aadc06bec10ae",
+    "references/openrouter-free-tts-audition-findings-2026-08-17.md": "6dd8a2bb5f87535321a80bf5fd08665394208f68d6ce467e8c2ca7189faa7fa0",
+    "references/voice-cast-registry-discipline.md": "2b8f2f7b3898691e65c2d6cef8163a1f046971bb503939ee12f87d7bcdb243a9",
+    "references/openrouter-fish-deepgram-tts-auditions.md": "2db835ff37fb29f8e4e4c4c1cd6d37f90ae9d3aa57d76c80007a3ff6cffb5652",
+    "references/spoken-scripture-refs-and-debreath.md": "dadd028d67982c489307b738141137227aa67e1f0ddbdbc0568ff7828d4a749a",
+    "references/grok-supergrok-tts-entitlement-and-voice-roster.md": "17b27a1207ecec40f6ddc1147d0367692d8a91ad39b9266422f9d8e7979f06d1",
+    "references/final-text-to-tts-handoff.md": "52264b5c92630d1981aefe341ab33b589af9dcf6e7546744c640a4acff782a7b",
+    "references/openrouter-longform-narrator-comparisons.md": "633b055c2b154ecc59b63831b21755815ff5e4d0cde5b2f1eaae66e81ecb92ab",
+    "references/openrouter-deepgram-dual-voice-longform.md": "47909e4fdaff7dbbc75975db2c2938006691b5c7b3e2d9540fd803b9fd2cc588",
+    "references/openai-longform-tts-fallback.md": "16ede7e31695d022555cd1302744228258c7df969babc81f8a201076b24c22c0",
+    "references/john-sessions-9-11-dry-production-verification-2026-09-04.md": "ff95796bfa001ca1703479ecb9816c7e454a1818c59e7a62526edb333b52a7ff",
+    "references/new-testament-words-of-christ-grok-voice-routing.md": "bbf05ac6562c85ea33d9a5200598654a138060cd186f820041ccecf41da43c8d",
+    "references/john-sessions-3-7-cast-survey-and-openrouter-auditions-2026-08-18.md": "5b1f717a09110273227f14745e0c4872bd52c7b210a465cf0662e18393c60433",
+    "scripts/make_narration_vtt.py": "ea410967995d668c966d01077e38a77d5d9c27d2e1a66ffe63e79c8b142bff8e",
+    "scripts/spoken_refs_and_debreath.py": "5188aeab94417f11c94fc24d29e149e4017c0a54236ba06e04cd993dcd228243",
+    "scripts/test_make_narration_vtt.py": "3d68111bb6e7b1c9976878899477c0e29bb749ee04a4561a7a1832f688f05375",
+    "scripts/__pycache__/test_make_narration_vtt.cpython-311.pyc": "6057fa7a7975ac147e9f834fa2393d52d01109ee68efb2d96091530628294d70",
+    "scripts/__pycache__/make_narration_vtt.cpython-311.pyc": "e424cb861e2eacfaeb039dd83c48549ab2c9bff8b583aaf8272e398364597e2e",
+    "scripts/__pycache__/spoken_refs_and_debreath.cpython-311.pyc": "bd94e776a1cde9814a15258f2f577b769debf595ed7cea345aec1a5903495db9"
+  },
+  "frontmatter_original_lines": [
+    1,
+    10
+  ],
+  "blocks": [
+    {
+      "id": "A011-A018",
+      "original_start": 11,
+      "original_end": 18,
+      "home": "references/workflow-introduction.md",
+      "begin": "<!-- CONSERVED A011-A018 BEGIN -->\n",
+      "end": "<!-- CONSERVED A011-A018 END -->\n",
+      "sha256": "228db3de7c3407d0992d7e9c8199e6083d4aa691a850778d3e71696cb57dff6b"
+    },
+    {
+      "id": "A019-A037",
+      "original_start": 19,
+      "original_end": 37,
+      "home": "references/workflow-publication.md",
+      "begin": "<!-- CONSERVED A019-A037 BEGIN -->\n",
+      "end": "<!-- CONSERVED A019-A037 END -->\n",
+      "sha256": "f9bfd721697ca3ab589d7814ec5f67534fff44d243bbe40ed12db23344d25954"
+    },
+    {
+      "id": "A038-A073",
+      "original_start": 38,
+      "original_end": 73,
+      "home": "references/workflow-providers.md",
+      "begin": "<!-- CONSERVED A038-A073 BEGIN -->\n",
+      "end": "<!-- CONSERVED A038-A073 END -->\n",
+      "sha256": "f98dc1abf13dc2acea1af895f92517d9e09c2b5e2b164b65704da470cfe8724d"
+    },
+    {
+      "id": "A074-A083",
+      "original_start": 74,
+      "original_end": 83,
+      "home": "references/workflow-vtt.md",
+      "begin": "<!-- CONSERVED A074-A083 BEGIN -->\n",
+      "end": "<!-- CONSERVED A074-A083 END -->\n",
+      "sha256": "becd78a6905b99afbcabdf71f3a66a2fa0d117d0636535ff3d50320470c68bd0"
+    },
+    {
+      "id": "A084-A097",
+      "original_start": 84,
+      "original_end": 97,
+      "home": "references/workflow-casting.md",
+      "begin": "<!-- CONSERVED A084-A097 BEGIN -->\n",
+      "end": "<!-- CONSERVED A084-A097 END -->\n",
+      "sha256": "962be7c33c838a71b065b96dc6c6853b4bb24d84405ecec39e58dd2e4bcf2692"
+    },
+    {
+      "id": "A098-A101",
+      "original_start": 98,
+      "original_end": 101,
+      "home": "references/workflow-batch-resume.md",
+      "begin": "<!-- CONSERVED A098-A101 BEGIN -->\n",
+      "end": "<!-- CONSERVED A098-A101 END -->\n",
+      "sha256": "57d4f2c5146eba2472a35043e462c02aa9c36b37f3b2f93066a9273e6fe05bee"
+    },
+    {
+      "id": "A102-A105",
+      "original_start": 102,
+      "original_end": 105,
+      "home": "references/workflow-casting.md",
+      "begin": "<!-- CONSERVED A102-A105 BEGIN -->\n",
+      "end": "<!-- CONSERVED A102-A105 END -->\n",
+      "sha256": "2ca61f58446b4e19b3245fd2c21cd589a238b1a119b322abaa90f4ea3ff17a63"
+    },
+    {
+      "id": "A106-A109",
+      "original_start": 106,
+      "original_end": 109,
+      "home": "references/workflow-source-policy.md",
+      "begin": "<!-- CONSERVED A106-A109 BEGIN -->\n",
+      "end": "<!-- CONSERVED A106-A109 END -->\n",
+      "sha256": "8eef4a6c912174104043aab69b343c11c38a2cbfda6df2d5ba23e64c2bce78b4"
+    },
+    {
+      "id": "A110-A113",
+      "original_start": 110,
+      "original_end": 113,
+      "home": "references/workflow-casting.md",
+      "begin": "<!-- CONSERVED A110-A113 BEGIN -->\n",
+      "end": "<!-- CONSERVED A110-A113 END -->\n",
+      "sha256": "f1f28e6643a17b7267f3187c3dc096776058b500075890c26745d02a17fdd37d"
+    },
+    {
+      "id": "A114-A115",
+      "original_start": 114,
+      "original_end": 115,
+      "home": "references/workflow-performance.md",
+      "begin": "<!-- CONSERVED A114-A115 BEGIN -->\n",
+      "end": "<!-- CONSERVED A114-A115 END -->\n",
+      "sha256": "e2cf1c04a2955a7e8f8af41b7dd6bd4908505ac12245c595f37c061c22d7a2f2"
+    },
+    {
+      "id": "A116-A121",
+      "original_start": 116,
+      "original_end": 121,
+      "home": "references/workflow-casting.md",
+      "begin": "<!-- CONSERVED A116-A121 BEGIN -->\n",
+      "end": "<!-- CONSERVED A116-A121 END -->\n",
+      "sha256": "b2bec423d5fde6cd896f8cee06b858245ac9e57884f97e9eaace8cea9d1857b8"
+    },
+    {
+      "id": "A122-A125",
+      "original_start": 122,
+      "original_end": 125,
+      "home": "references/workflow-repair-stt.md",
+      "begin": "<!-- CONSERVED A122-A125 BEGIN -->\n",
+      "end": "<!-- CONSERVED A122-A125 END -->\n",
+      "sha256": "75b4f22965cfed43cd97b305617595a2844dd1b09dad9f7a3edc3ad79bec2f78"
+    },
+    {
+      "id": "A126-A129",
+      "original_start": 126,
+      "original_end": 129,
+      "home": "references/workflow-prophetic.md",
+      "begin": "<!-- CONSERVED A126-A129 BEGIN -->\n",
+      "end": "<!-- CONSERVED A126-A129 END -->\n",
+      "sha256": "c4acbea6ed59020705e59045f2a3df2f0f9f25319b3380860a4ea376bf35c26e"
+    },
+    {
+      "id": "A130-A133",
+      "original_start": 130,
+      "original_end": 133,
+      "home": "references/workflow-repair-stt.md",
+      "begin": "<!-- CONSERVED A130-A133 BEGIN -->\n",
+      "end": "<!-- CONSERVED A130-A133 END -->\n",
+      "sha256": "3b6d98ca946c17bcd3328dfaef71ab709a1329d3750002fc87e149e2c2ad8b13"
+    },
+    {
+      "id": "A134-A155",
+      "original_start": 134,
+      "original_end": 155,
+      "home": "references/workflow-batch-resume.md",
+      "begin": "<!-- CONSERVED A134-A155 BEGIN -->\n",
+      "end": "<!-- CONSERVED A134-A155 END -->\n",
+      "sha256": "ac9d4bd13328e6d9e621f630f09a055d04206eea39592938c5164bfb8ff697f7"
+    },
+    {
+      "id": "A156-A163",
+      "original_start": 156,
+      "original_end": 163,
+      "home": "references/workflow-repair-stt.md",
+      "begin": "<!-- CONSERVED A156-A163 BEGIN -->\n",
+      "end": "<!-- CONSERVED A156-A163 END -->\n",
+      "sha256": "fc13ec545bc876802150bcfdde1112affbbfedb181a9dc6504f508557c031407"
+    },
+    {
+      "id": "A164-A165",
+      "original_start": 164,
+      "original_end": 165,
+      "home": "references/workflow-batch-resume.md",
+      "begin": "<!-- CONSERVED A164-A165 BEGIN -->\n",
+      "end": "<!-- CONSERVED A164-A165 END -->\n",
+      "sha256": "7986eee382a81be704d7db0b3fc69e3a8368e1e96f2ae19d48e88dfb452a15d8"
+    },
+    {
+      "id": "A166-A169",
+      "original_start": 166,
+      "original_end": 169,
+      "home": "references/workflow-finalization.md",
+      "begin": "<!-- CONSERVED A166-A169 BEGIN -->\n",
+      "end": "<!-- CONSERVED A166-A169 END -->\n",
+      "sha256": "7f7dbb40500e203bc30998086046db51c72c15efb9bc817ac8d3b631a526df99"
+    },
+    {
+      "id": "A170-A195",
+      "original_start": 170,
+      "original_end": 195,
+      "home": "references/workflow-publication.md",
+      "begin": "<!-- CONSERVED A170-A195 BEGIN -->\n",
+      "end": "<!-- CONSERVED A170-A195 END -->\n",
+      "sha256": "ae86cc80e45b50c339a941cf078c0855ac70e22d5b9eac07b0ce2b4664c3a6eb"
+    },
+    {
+      "id": "A196-A209",
+      "original_start": 196,
+      "original_end": 209,
+      "home": "references/workflow-music.md",
+      "begin": "<!-- CONSERVED A196-A209 BEGIN -->\n",
+      "end": "<!-- CONSERVED A196-A209 END -->\n",
+      "sha256": "24281fa9be0672a1753e4b09d3584ee9fc8ac6c38d327c5d6bfe1e142aa1e3cd"
+    },
+    {
+      "id": "A210-A217",
+      "original_start": 210,
+      "original_end": 217,
+      "home": "references/workflow-repair-stt.md",
+      "begin": "<!-- CONSERVED A210-A217 BEGIN -->\n",
+      "end": "<!-- CONSERVED A210-A217 END -->\n",
+      "sha256": "696e027ebf658e182352a5aef8e8f00e8d1678aaf6f3a3a4fa544dff405ab85f"
+    },
+    {
+      "id": "A218-A223",
+      "original_start": 218,
+      "original_end": 223,
+      "home": "references/workflow-casting.md",
+      "begin": "<!-- CONSERVED A218-A223 BEGIN -->\n",
+      "end": "<!-- CONSERVED A218-A223 END -->\n",
+      "sha256": "6b5f6c15babc02f8751caca5030a2c7c23c7e2ce8cae52a61d17569d7545a767"
+    },
+    {
+      "id": "A224-A227",
+      "original_start": 224,
+      "original_end": 227,
+      "home": "references/workflow-music.md",
+      "begin": "<!-- CONSERVED A224-A227 BEGIN -->\n",
+      "end": "<!-- CONSERVED A224-A227 END -->\n",
+      "sha256": "b574b6aaecc1e674c15727353d830b3b5a3a8331a040d7ff51b91ef230a69658"
+    },
+    {
+      "id": "A228-A231",
+      "original_start": 228,
+      "original_end": 231,
+      "home": "references/workflow-storage.md",
+      "begin": "<!-- CONSERVED A228-A231 BEGIN -->\n",
+      "end": "<!-- CONSERVED A228-A231 END -->\n",
+      "sha256": "f3b50b5c91a175e2c5dbb8347697611ee8e7957cd1093bacc7daa91e1527790d"
+    },
+    {
+      "id": "A232-A250",
+      "original_start": 232,
+      "original_end": 250,
+      "home": "references/workflow-source-policy.md",
+      "begin": "<!-- CONSERVED A232-A250 BEGIN -->\n",
+      "end": "<!-- CONSERVED A232-A250 END -->\n",
+      "sha256": "0929fb937b403bd3d91d6f97b6842caa0f8ba7a8a783f20f74de9e3bec3ac97b"
+    },
+    {
+      "id": "A251-A264",
+      "original_start": 251,
+      "original_end": 264,
+      "home": "references/workflow-semantic-routing.md",
+      "begin": "<!-- CONSERVED A251-A264 BEGIN -->\n",
+      "end": "<!-- CONSERVED A251-A264 END -->\n",
+      "sha256": "e835568312c04cbf810dd3aa79d8ff68909920c775a701b3396c47e7062bb747"
+    },
+    {
+      "id": "A265-A270",
+      "original_start": 265,
+      "original_end": 270,
+      "home": "references/workflow-source-policy.md",
+      "begin": "<!-- CONSERVED A265-A270 BEGIN -->\n",
+      "end": "<!-- CONSERVED A265-A270 END -->\n",
+      "sha256": "e90a6582c6aa30eb76026cfc9a1e3e80b524700865832993f2ff95f398ccb94e"
+    },
+    {
+      "id": "A271-A284",
+      "original_start": 271,
+      "original_end": 284,
+      "home": "references/workflow-storage.md",
+      "begin": "<!-- CONSERVED A271-A284 BEGIN -->\n",
+      "end": "<!-- CONSERVED A271-A284 END -->\n",
+      "sha256": "8501e7062b2cab41d721338bc136f96849852958d4f2d2db1a5e2f37e1691afa"
+    },
+    {
+      "id": "A285-A313",
+      "original_start": 285,
+      "original_end": 313,
+      "home": "references/workflow-diagnosis.md",
+      "begin": "<!-- CONSERVED A285-A313 BEGIN -->\n",
+      "end": "<!-- CONSERVED A285-A313 END -->\n",
+      "sha256": "30aab0494286d22a282f5f712a6786938e538a30b41ceb5566a004cd3258eae6"
+    },
+    {
+      "id": "A314-A328",
+      "original_start": 314,
+      "original_end": 328,
+      "home": "references/workflow-source-policy.md",
+      "begin": "<!-- CONSERVED A314-A328 BEGIN -->\n",
+      "end": "<!-- CONSERVED A314-A328 END -->\n",
+      "sha256": "e9f5eb54c0f531af6413feae108e2935b9d1ee38fddcc8693dc6d79aa7374125"
+    },
+    {
+      "id": "A329-A336",
+      "original_start": 329,
+      "original_end": 336,
+      "home": "references/workflow-delivery.md",
+      "begin": "<!-- CONSERVED A329-A336 BEGIN -->\n",
+      "end": "<!-- CONSERVED A329-A336 END -->\n",
+      "sha256": "d48d6a7accc688847fcf52d0fc460061e6c3aae594e70185d619b29cd8acbdc5"
+    },
+    {
+      "id": "A337-A365",
+      "original_start": 337,
+      "original_end": 365,
+      "home": "references/workflow-verification.md",
+      "begin": "<!-- CONSERVED A337-A365 BEGIN -->\n",
+      "end": "<!-- CONSERVED A337-A365 END -->\n",
+      "sha256": "a1b5ef17ce0986d0607b7674678ee16ee975d030fb3f01f7e5135b1448046106"
+    },
+    {
+      "id": "A366-A380",
+      "original_start": 366,
+      "original_end": 380,
+      "home": "references/workflow-batch-resume.md",
+      "begin": "<!-- CONSERVED A366-A380 BEGIN -->\n",
+      "end": "<!-- CONSERVED A366-A380 END -->\n",
+      "sha256": "da682b7f2df647ca836712a481dfb91d3a720ce9566888139c429d39662d530c"
+    },
+    {
+      "id": "A381-A406",
+      "original_start": 381,
+      "original_end": 406,
+      "home": "references/workflow-support-index.md",
+      "begin": "<!-- CONSERVED A381-A406 BEGIN -->\n",
+      "end": "<!-- CONSERVED A381-A406 END -->\n",
+      "sha256": "feb753d38bf4a09f2f5b4daca0b0d98fb761eb21e0eb056e4a19bf49d95d77c4"
+    }
+  ],
+  "section_map": [
+    {
+      "line": 19,
+      "heading": "## Publication and podcast handoff gate",
+      "home": "references/workflow-publication.md"
+    },
+    {
+      "line": 38,
+      "heading": "## Grok/xAI preflight gate",
+      "home": "references/workflow-providers.md"
+    },
+    {
+      "line": 56,
+      "heading": "## Explicit OpenAI fallback lane",
+      "home": "references/workflow-providers.md"
+    },
+    {
+      "line": 74,
+      "heading": "## Timed WebVTT transcripts",
+      "home": "references/workflow-vtt.md"
+    },
+    {
+      "line": 84,
+      "heading": "## Where audio records live (canonical, not the workspace)",
+      "home": "references/workflow-casting.md"
+    },
+    {
+      "line": 94,
+      "heading": "## Multi-character Scripture casting and audition gate",
+      "home": "references/workflow-casting.md"
+    },
+    {
+      "line": 122,
+      "heading": "## Old Testament character-cast retrofit",
+      "home": "references/workflow-repair-stt.md"
+    },
+    {
+      "line": 196,
+      "heading": "## Custom music beds and corpus-wide remix releases",
+      "home": "references/workflow-music.md"
+    },
+    {
+      "line": 210,
+      "heading": "## Selective revision policy",
+      "home": "references/workflow-repair-stt.md"
+    },
+    {
+      "line": 224,
+      "heading": "## New-series sound-design and mastering research",
+      "home": "references/workflow-music.md"
+    },
+    {
+      "line": 228,
+      "heading": "## Durable audio-production research artifacts",
+      "home": "references/workflow-storage.md"
+    },
+    {
+      "line": 232,
+      "heading": "## Default policy",
+      "home": "references/workflow-source-policy.md"
+    },
+    {
+      "line": 271,
+      "heading": "## Storage lifecycle after verified publication",
+      "home": "references/workflow-storage.md"
+    },
+    {
+      "line": 285,
+      "heading": "## Required coverage and currency check",
+      "home": "references/workflow-diagnosis.md"
+    },
+    {
+      "line": 314,
+      "heading": "## Active source filtering",
+      "home": "references/workflow-source-policy.md"
+    },
+    {
+      "line": 329,
+      "heading": "## Hermes WebUI sample delivery",
+      "home": "references/workflow-delivery.md"
+    },
+    {
+      "line": 337,
+      "heading": "## Verification checklist",
+      "home": "references/workflow-verification.md"
+    },
+    {
+      "line": 366,
+      "heading": "## Long-running Grok generation monitoring",
+      "home": "references/workflow-batch-resume.md"
+    },
+    {
+      "line": 381,
+      "heading": "## Support files",
+      "home": "references/workflow-support-index.md"
+    }
+  ]
+}

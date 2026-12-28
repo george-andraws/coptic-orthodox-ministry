@@ -1,0 +1,15 @@
+# Prophetic — conserved operational rules
+
+MUST apply these instructions when this branch is selected. This is a lossless move from the original core, not an optional historical archive. The compact core controls scope, authorization, and book-specific policy precedence; no branch relaxes its gates. Read the applicable linked procedure before using it.
+
+## Coverage blocks
+
+- A126–A129: original lines 126–129
+
+<!-- CONSERVED A126-A129 BEGIN -->
+For a prophet-led book, do not confuse the prophet with a rare quoted character. If George has approved the prophet as the book's principal Scripture voice, make that voice the default for prophetic proclamation and reserve the generic Scripture narrator for true narrative framing. In a first-person prophetic vision or memoir, the prophet voice also owns literary narration such as `I saw`, `I heard`, `I looked`, `the word came to me`, and `he said to me`; split the following divine or character utterance at the real clause boundary, and reserve the neutral narrator for genuinely editorial or non-prophetic framing. Divine speech requires a clause-aware, stateful attribution pass: an introductory formula such as “Thus saith the Lord” usually opens a continuing speech run, not a one-verse role. Carry the Lord role across verse, paragraph, chapter, and production-session boundaries until a source-supported speaker transition closes it; a new source file or session number is not itself a speaker reset. At every session boundary, inspect the prior session’s final speech state and the next session’s opening before assigning the first verse, then add a complete-verse regression fixture for the first real transition back to prophetic narration or guide speech. Cross-reference ambiguous openings and closures against the canonical biblical text and the study guide's attribution, and manually inspect boundary verses.
+
+For Brenton/LXX especially, parse nested messenger formulas from the outside inward. Keep the complete human carrier frame with the prophet or named messenger, including every reporting clause through the final attribution comma, then switch voices only when the actual quoted utterance begins. Do not switch merely at the words `Thus saith`; a line shaped like `the prophet said ... Thus shall ye say ... Thus saith the Lord, [message]` keeps the entire nested frame with the prophet and assigns only `[message]` and its supported continuation to the Lord. When an attribution closes the utterance, keep the preceding divine words with the Lord and render the terminal `saith the Lord` formula with the prophet. When a named human prays, answers, threatens, or reports a ruler's words, keep Isaiah's narrative frame with Isaiah and route the utterance to that named human; addressing the Lord does not make a prayer divine speech. Apply source-specific reviewed ledger rules before generic formula matching so a broad `Thus saith` rule cannot steal named-human dialogue. Conversely, a named antagonist saying `Thus says the king ...` remains that antagonist's direct speech unless the source explicitly establishes a separately performed nested speaker.
+
+<!-- CONSERVED A126-A129 END -->
+

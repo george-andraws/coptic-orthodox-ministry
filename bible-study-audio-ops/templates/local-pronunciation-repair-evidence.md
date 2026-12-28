@@ -1,0 +1,7 @@
+# Local pronunciation repair evidence checklist
+
+Use with the existing repair, storage and current-master VTT references. This template grants no take, synthesis or installation authority.
+
+- Bind each occurrence to the full selected take, final-master hash, source phrase and measured PCM range. Compare source-blind word recognition with an offline phoneme model when recognizers disagree about similar sounds. Preserve both observations; neither is human listening.
+- Qualify a Grok pronunciation replacement on the exact selected contextual audio. Isolated IPA success does not guarantee the same pronunciation in a long block, and a whole-block retake can introduce a new error elsewhere. Prefer a verified same-voice word or sentence donor over repeated long retakes. Check the full donor phoneme extent, quiet cut boundaries, exact reconstructed PCM, and both adjacent words in the final master.
+- Cancel superseded recognition writers before starting a successor pass. For unchanged intervals, carry measured anchors forward only with identical ordered take hashes, trim and pre-encode PCM, measured frame offsets, and a documented comparison of decoded MP3 windows across the re-encode. Recognize every changed interval and its joins on the actual successor. Save raw observations and the derived map separately, then run the unchanged VTT builder and all final timing, source and canonical readback checks.

@@ -1,0 +1,346 @@
+[
+  {
+    "prompt": "Generate only missing simple non-Psalms narration, approved dry lane.",
+    "manifest": {
+      "operation": "generate_missing",
+      "source_shape": "plain_single_voice",
+      "providers": [
+        "xai-oauth"
+      ],
+      "flags": [],
+      "mix_policy": "dry",
+      "bed_path": "",
+      "producer_count": 1,
+      "authorizations": {}
+    },
+    "expected_groups": [
+      "baseline",
+      "generation",
+      "missing_audio",
+      "xai",
+      "production_quality"
+    ]
+  },
+  {
+    "prompt": "Backfill written VTT for an existing NT MP3; no audio changes.",
+    "manifest": {
+      "operation": "vtt_only",
+      "source_shape": "plain_single_voice",
+      "providers": [],
+      "flags": [],
+      "mix_policy": "dry",
+      "bed_path": "",
+      "producer_count": 1,
+      "authorizations": {}
+    },
+    "expected_groups": [
+      "baseline"
+    ]
+  },
+  {
+    "prompt": "Repair OT approved character spans; ASR omission is ambiguous.",
+    "manifest": {
+      "operation": "selective_repair",
+      "source_shape": "plain_single_voice",
+      "providers": [
+        "xai-oauth"
+      ],
+      "flags": [
+        "multi_character",
+        "selective_preservation",
+        "stt_ambiguity"
+      ],
+      "mix_policy": "dry",
+      "bed_path": "",
+      "producer_count": 1,
+      "authorizations": {
+        "repair": true
+      }
+    },
+    "expected_groups": [
+      "baseline",
+      "repair",
+      "casting",
+      "xai",
+      "production_quality"
+    ]
+  },
+  {
+    "prompt": "Resume the authorized prophetic remainder with nested carrier attribution and cloud placeholders.",
+    "manifest": {
+      "operation": "generate_missing",
+      "source_shape": "prophetic_ledger",
+      "providers": [
+        "xai-oauth"
+      ],
+      "flags": [
+        "batch",
+        "resume",
+        "cloud_backed",
+        "multi_character"
+      ],
+      "mix_policy": "dry",
+      "bed_path": "",
+      "producer_count": 1,
+      "authorizations": {}
+    },
+    "expected_groups": [
+      "baseline",
+      "generation",
+      "missing_audio",
+      "casting",
+      "prophetic",
+      "batch_resume",
+      "cloud_snapshot",
+      "xai",
+      "production_quality"
+    ]
+  },
+  {
+    "prompt": "Gospel semantic Christ spans with session-scoped edition and approved dry pace.",
+    "manifest": {
+      "operation": "generate_missing",
+      "source_shape": "guide_semantic_spans",
+      "providers": [
+        "xai-oauth"
+      ],
+      "flags": [
+        "edition_scoped",
+        "john_edition"
+      ],
+      "mix_policy": "dry",
+      "bed_path": "",
+      "producer_count": 1,
+      "authorizations": {}
+    },
+    "expected_groups": [
+      "baseline",
+      "generation",
+      "missing_audio",
+      "semantic_routing",
+      "casting",
+      "edition",
+      "john_edition",
+      "xai",
+      "production_quality"
+    ]
+  },
+  {
+    "prompt": "Psalm split guide in its explicitly approved bed lane.",
+    "manifest": {
+      "operation": "generate_missing",
+      "source_shape": "split_guide",
+      "providers": [
+        "xai-oauth"
+      ],
+      "flags": [
+        "psalms_pipeline"
+      ],
+      "mix_policy": "approved_bed",
+      "bed_path": "/approved/psalm-bed.mp3",
+      "producer_count": 1,
+      "authorizations": {}
+    },
+    "expected_groups": [
+      "baseline",
+      "generation",
+      "missing_audio",
+      "psalms_pipeline",
+      "music",
+      "xai",
+      "production_quality"
+    ]
+  },
+  {
+    "prompt": "Overview with standalone Brenton quotes and the explicitly approved Joshua bed.",
+    "manifest": {
+      "operation": "generate_missing",
+      "source_shape": "overview",
+      "providers": [
+        "xai-oauth"
+      ],
+      "flags": [
+        "joshua_pipeline",
+        "inline_scripture"
+      ],
+      "mix_policy": "approved_bed",
+      "bed_path": "/approved/joshua-bed.mp3",
+      "producer_count": 1,
+      "authorizations": {}
+    },
+    "expected_groups": [
+      "baseline",
+      "generation",
+      "missing_audio",
+      "overview",
+      "joshua_pipeline",
+      "semantic_routing",
+      "music",
+      "xai",
+      "production_quality"
+    ]
+  },
+  {
+    "prompt": "Inline Scripture quotations in a lesson; preserve non-Scripture quotes.",
+    "manifest": {
+      "operation": "generate_missing",
+      "source_shape": "guide_inline_scripture",
+      "providers": [
+        "xai-oauth"
+      ],
+      "flags": [],
+      "mix_policy": "dry",
+      "bed_path": "",
+      "producer_count": 1,
+      "authorizations": {}
+    },
+    "expected_groups": [
+      "baseline",
+      "generation",
+      "missing_audio",
+      "semantic_routing",
+      "xai",
+      "production_quality"
+    ]
+  },
+  {
+    "prompt": "Licensed custom remix without synthesis and with authorized publication handoff.",
+    "manifest": {
+      "operation": "remix",
+      "source_shape": "plain_single_voice",
+      "providers": [],
+      "flags": [
+        "custom_music",
+        "publication_requested"
+      ],
+      "mix_policy": "custom_music",
+      "bed_path": "/approved/licensed.mp3",
+      "producer_count": 1,
+      "authorizations": {
+        "remix": true,
+        "publish": true
+      }
+    },
+    "expected_groups": [
+      "baseline",
+      "music",
+      "publication",
+      "production_quality"
+    ]
+  },
+  {
+    "prompt": "Explicit approved OpenAI fallback, not inferred from xAI failure.",
+    "manifest": {
+      "operation": "generate_missing",
+      "source_shape": "plain_single_voice",
+      "providers": [
+        "openai-api"
+      ],
+      "flags": [
+        "provider_fallback"
+      ],
+      "mix_policy": "dry",
+      "bed_path": "",
+      "producer_count": 1,
+      "authorizations": {
+        "fallback": true
+      }
+    },
+    "expected_groups": [
+      "baseline",
+      "generation",
+      "missing_audio",
+      "openai",
+      "fallback",
+      "production_quality"
+    ]
+  },
+  {
+    "prompt": "Cold archive accepted corpus and reconcile storage, no generation.",
+    "manifest": {
+      "operation": "storage",
+      "source_shape": "plain_single_voice",
+      "providers": [],
+      "flags": [],
+      "mix_policy": "dry",
+      "bed_path": "",
+      "producer_count": 1,
+      "authorizations": {}
+    },
+    "expected_groups": [
+      "baseline",
+      "storage"
+    ]
+  },
+  {
+    "prompt": "Audition unresolved roles with production-route comparisons only.",
+    "manifest": {
+      "operation": "audition",
+      "source_shape": "plain_single_voice",
+      "providers": [
+        "xai-oauth",
+        "openrouter"
+      ],
+      "flags": [],
+      "mix_policy": "dry",
+      "bed_path": "",
+      "producer_count": 1,
+      "authorizations": {}
+    },
+    "expected_groups": [
+      "baseline",
+      "casting",
+      "delivery",
+      "xai",
+      "openrouter",
+      "production_quality"
+    ]
+  },
+  {
+    "prompt": "Narrate a single published lesson URL with direct inline Scripture; no book index exists.",
+    "manifest": {
+      "operation": "generate_missing",
+      "source_shape": "standalone_lesson",
+      "providers": [
+        "xai-oauth"
+      ],
+      "flags": [
+        "inline_scripture"
+      ],
+      "mix_policy": "dry",
+      "bed_path": "",
+      "producer_count": 1,
+      "authorizations": {}
+    },
+    "expected_groups": [
+      "baseline",
+      "generation",
+      "missing_audio",
+      "semantic_routing",
+      "xai",
+      "production_quality"
+    ]
+  },
+  {
+    "prompt": "Generate approved narration with direct Gemini Batch; reference loading is not production approval.",
+    "manifest": {
+      "operation": "generate_missing",
+      "source_shape": "plain_single_voice",
+      "providers": [
+        "gemini-direct"
+      ],
+      "flags": [],
+      "mix_policy": "dry",
+      "bed_path": "",
+      "producer_count": 1,
+      "authorizations": {}
+    },
+    "expected_groups": [
+      "baseline",
+      "generation",
+      "missing_audio",
+      "production_quality",
+      "gemini_direct"
+    ]
+  }
+]

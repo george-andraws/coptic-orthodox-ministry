@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "purpose": "Offline reference routing only; never production approval or generator execution",
+  "baseline": [
+    "baseline"
+  ],
+  "groups": {
+    "baseline": [
+      "references/baseline-operation-gates.md",
+      "references/workflow-introduction.md",
+      "references/workflow-source-policy.md",
+      "references/workflow-verification.md",
+      "references/workflow-finalization.md",
+      "references/workflow-vtt.md",
+      "references/narration-webvtt.md",
+      "references/spoken-scripture-refs-and-debreath.md",
+      "references/final-text-to-tts-handoff.md",
+      "references/voice-cast-registry-discipline.md",
+      "references/workflow-performance.md"
+    ],
+    "generation": [
+      "references/workflow-batch-resume.md"
+    ],
+    "casting": [
+      "references/workflow-casting.md",
+      "references/multi-character-scripture-casting-and-auditions.md",
+      "references/direct-dialogue-narrative-frame-segmentation.md"
+    ],
+    "prophetic": [
+      "references/workflow-prophetic.md",
+      "references/prophetic-book-speaker-routing.md"
+    ],
+    "repair": [
+      "references/workflow-repair-stt.md",
+      "references/old-testament-character-cast-retrofit.md",
+      "references/selective-audio-revision-verse-labels-and-pacing.md"
+    ],
+    "batch_resume": [
+      "references/workflow-batch-resume.md",
+      "references/parallel-grok-batch-and-watcher-pattern.md"
+    ],
+    "cloud_snapshot": [
+      "references/workflow-source-policy.md",
+      "references/workflow-publication.md"
+    ],
+    "missing_audio": [
+      "references/workflow-diagnosis.md",
+      "references/published-corpus-missing-audio-audit.md",
+      "references/legacy-audio-recovery-and-frontmatter.md",
+      "references/stale-audio-policy-regeneration.md"
+    ],
+    "music": [
+      "references/workflow-music.md",
+      "references/reverent-spoken-word-sound-design-and-mastering.md"
+    ],
+    "psalms_pipeline": [
+      "references/split-chapter-grok-psalms-tts-audio.md"
+    ],
+    "joshua_pipeline": [
+      "references/joshua-bed-grok-audio-for-book-batches.md"
+    ],
+    "overview": [
+      "references/kings-chronicles-overview-grok-joshua-audio.md"
+    ],
+    "semantic_routing": [
+      "references/workflow-semantic-routing.md",
+      "references/new-testament-words-of-christ-grok-voice-routing.md",
+      "references/direct-dialogue-narrative-frame-segmentation.md",
+      "references/dual-voice-grok-lesson-audio-and-pcm-mix.md"
+    ],
+    "edition": [
+      "references/voice-cast-registry-discipline.md"
+    ],
+    "john_edition": [
+      "references/john-nt-cast-locks-2026-08-18.md",
+      "references/john-sessions-3-5-production-routing-2026-08-18.md",
+      "references/john-sessions-3-7-production-and-publication-2026-08-18.md",
+      "references/john-sessions-3-7-cast-survey-and-openrouter-auditions-2026-08-18.md",
+      "references/john-sessions-9-11-dry-production-verification-2026-09-04.md"
+    ],
+    "xai": [
+      "references/workflow-providers.md",
+      "references/grok-tts-preflight-and-credit-gate.md",
+      "references/grok-supergrok-tts-entitlement-and-voice-roster.md"
+    ],
+    "openai": [
+      "references/openai-api-vs-chatgpt-voice-tts-rights-and-billing.md"
+    ],
+    "openrouter": [
+      "references/xai-oauth-openrouter-gemini-cast-auditions.md",
+      "references/openrouter-fish-deepgram-tts-auditions.md",
+      "references/openrouter-deepgram-dual-voice-longform.md",
+      "references/mixed-provider-three-voice-dry-audio.md",
+      "references/openrouter-longform-narrator-comparisons.md"
+    ],
+    "fallback": [
+      "references/workflow-providers.md",
+      "references/openai-longform-tts-fallback.md"
+    ],
+    "storage": [
+      "references/workflow-storage.md",
+      "references/obsidian-audio-production-artifact-migration.md"
+    ],
+    "publication": [
+      "references/workflow-publication.md"
+    ],
+    "delivery": [
+      "references/workflow-delivery.md"
+    ],
+    "research": [
+      "references/workflow-music.md",
+      "references/openrouter-free-tts-audition-findings-2026-08-17.md"
+    ],
+    "support_index": [
+      "references/workflow-support-index.md"
+    ],
+    "audio_only": [
+      "references/audio-only-review.md",
+      "references/baseline-operation-gates.md"
+    ],
+    "audio_repair": [
+      "references/workflow-repair-stt.md",
+      "references/selective-audio-revision-verse-labels-and-pacing.md",
+      "references/spoken-scripture-refs-and-debreath.md",
+      "references/voice-cast-registry-discipline.md"
+    ],
+    "gemini_direct": [
+      "references/gemini-direct-tts-and-batch.md"
+    ],
+    "production_quality": [
+      "references/production-quality-efficiency-and-models.md"
+    ]
+  },
+  "operations": {
+    "generate_missing": [
+      "generation",
+      "missing_audio",
+      "production_quality"
+    ],
+    "regenerate": [
+      "generation",
+      "missing_audio",
+      "production_quality"
+    ],
+    "selective_repair": [
+      "repair",
+      "production_quality"
+    ],
+    "remix": [
+      "music",
+      "production_quality"
+    ],
+    "vtt_only": [],
+    "audit": [
+      "missing_audio"
+    ],
+    "cast_plan": [
+      "casting"
+    ],
+    "audition": [
+      "casting",
+      "delivery",
+      "production_quality"
+    ],
+    "storage": [
+      "storage"
+    ],
+    "delivery": [
+      "delivery"
+    ],
+    "publication": [
+      "publication"
+    ],
+    "research": [
+      "research"
+    ]
+  },
+  "flags": {
+    "multi_character": [
+      "casting"
+    ],
+    "inline_scripture": [
+      "semantic_routing"
+    ],
+    "semantic_spans": [
+      "semantic_routing"
+    ],
+    "distinct_scripture": [
+      "semantic_routing"
+    ],
+    "edition_scoped": [
+      "casting",
+      "edition"
+    ],
+    "john_edition": [
+      "casting",
+      "edition",
+      "john_edition"
+    ],
+    "prophetic": [
+      "casting",
+      "prophetic"
+    ],
+    "selective_preservation": [
+      "repair"
+    ],
+    "stt_ambiguity": [
+      "repair"
+    ],
+    "batch": [
+      "batch_resume"
+    ],
+    "partial_or_lock": [
+      "batch_resume"
+    ],
+    "resume": [
+      "batch_resume"
+    ],
+    "cloud_backed": [
+      "cloud_snapshot"
+    ],
+    "custom_music": [
+      "music"
+    ],
+    "provider_fallback": [
+      "fallback"
+    ],
+    "performance_annotations": [
+      "casting"
+    ],
+    "psalms_pipeline": [
+      "psalms_pipeline"
+    ],
+    "joshua_pipeline": [
+      "joshua_pipeline"
+    ],
+    "delivery_requested": [
+      "delivery"
+    ],
+    "publication_requested": [
+      "publication"
+    ],
+    "archive_requested": [
+      "storage"
+    ],
+    "support_lookup": [
+      "support_index"
+    ]
+  },
+  "source_shapes": {
+    "plain_single_voice": [],
+    "guide_blockquotes": [],
+    "guide_inline_scripture": [
+      "semantic_routing"
+    ],
+    "guide_semantic_spans": [
+      "semantic_routing"
+    ],
+    "overview": [
+      "overview"
+    ],
+    "split_guide": [],
+    "prophetic_ledger": [
+      "casting",
+      "prophetic"
+    ],
+    "standalone_lesson": []
+  },
+  "providers": {
+    "xai-oauth": [
+      "xai"
+    ],
+    "xai-api": [
+      "xai"
+    ],
+    "openai-api": [
+      "openai"
+    ],
+    "openrouter": [
+      "openrouter"
+    ],
+    "gemini-direct": [
+      "gemini_direct"
+    ]
+  },
+  "authorization_modes": {
+    "regenerate": "regenerate",
+    "selective_repair": "repair",
+    "remix": "remix",
+    "publication": "publish"
+  },
+  "authorization_flags": {
+    "provider_fallback": "fallback",
+    "publication_requested": "publish"
+  },
+  "note": "No source shape is supported for production merely because routing accepts its label; inspect real bytes and tested generator evidence.",
+  "review_scopes": [
+    "audio_only",
+    "content_plus_audio"
+  ],
+  "audio_only_profile": {
+    "note": "Optional review_scope=audio_only: approved source and accepted cast/edition are a frozen baseline. Replaces the content-design baseline with one self-contained gate reference; operation, provider, bed, batch, cloud, delivery and publication branches stay additive and every authorization/mix/parallel check is unchanged.",
+    "baseline": [
+      "audio_only"
+    ],
+    "operations": {
+      "vtt_only": [],
+      "selective_repair": [
+        "audio_repair",
+        "production_quality"
+      ]
+    },
+    "flag_overrides": {
+      "multi_character": [],
+      "inline_scripture": [],
+      "semantic_spans": [],
+      "distinct_scripture": [],
+      "performance_annotations": [],
+      "prophetic": [],
+      "edition_scoped": [],
+      "john_edition": [
+        "john_edition"
+      ],
+      "selective_preservation": [
+        "audio_repair"
+      ],
+      "stt_ambiguity": [
+        "audio_repair"
+      ]
+    }
+  }
+}
