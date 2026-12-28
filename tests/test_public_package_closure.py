@@ -12,6 +12,7 @@ PUBLIC_PACKAGE_NAMES = {
     "coptic-orthodox-spiritual-lessons",
     "orthodox-biblical-explanation",
     "orthodox-iconography",
+    "neo-coptic-artwork",
     "coptic-lectionary-reference",
     "orthodox-apocalyptic-exegesis",
     "orthodox-shared-references",
@@ -54,7 +55,7 @@ class PublicPackageClosureTest(unittest.TestCase):
             root = REPO_ROOT / MANIFEST["mirror_root"] / package["name"]
             for source in sorted(root.rglob("*.md")):
                 text = source.read_text(encoding="utf-8")
-                for link in re.findall(r"\]\(([^()\s]+\.md)(?:#[^()\s]+)?\)", text):
+                for link in re.findall(r"\]\(([^()\s]+\.(?:md|png|webp))(?:#[^()\s]+)?\)", text):
                     if "://" in link or link.startswith(("/", "mailto:")):
                         continue
                     with self.subTest(package=package["name"], source=source.name, link=link):
@@ -88,7 +89,8 @@ class PublicPackageClosureTest(unittest.TestCase):
                 checked_files.append(REPO_ROOT / "shared-references" / shared_name)
 
         for path in checked_files:
-            text = path.read_text(encoding="utf-8")
+            errors = "replace" if path.suffix in {".png", ".webp"} else "strict"
+            text = path.read_text(encoding="utf-8", errors=errors)
             for label, marker in PRIVATE_MARKERS.items():
                 self.assertIsNone(marker.search(text), f"{label}: {path.relative_to(REPO_ROOT)}")
 

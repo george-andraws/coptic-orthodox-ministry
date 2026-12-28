@@ -118,9 +118,7 @@
     {
       "name": "exact-scripture-speaker-ledger",
       "source": "exact-scripture-speaker-ledger",
-      "mirror_files": [
-        "SKILL.md"
-      ],
+      "mirror_files": ["SKILL.md"],
       "shared_imports": []
     },
     {
@@ -156,6 +154,31 @@
       "mirror_files": [
         "SKILL.md",
         "templates/congregation-update.md"
+      ],
+      "shared_imports": []
+    },
+    {
+      "name": "neo-coptic-artwork",
+      "source": "neo-coptic-artwork",
+      "mirror_files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/alphas.png",
+        "assets/annunciation.webp",
+        "assets/christ-rescues-peter.webp",
+        "assets/christs-halo.png",
+        "assets/encounters-with-christ.webp",
+        "assets/first-passover.webp",
+        "assets/journey-to-egypt.webp",
+        "assets/obs-cruciform.png",
+        "assets/obs-footer.png",
+        "assets/obs-halo-detail.png",
+        "assets/obs-simon-of-cyrene.png",
+        "assets/obs-title.png",
+        "assets/st-matthew.webp",
+        "references/painting.md",
+        "references/review-and-placement.md",
+        "references/teaching-visuals.md"
       ],
       "shared_imports": []
     }

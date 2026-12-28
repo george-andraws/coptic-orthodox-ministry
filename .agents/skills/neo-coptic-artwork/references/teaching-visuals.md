@@ -1,0 +1,17 @@
+# Teaching visuals
+
+Choose the medium that answers the reader’s question. Use a painting to focus attention on a person or action. Use a vector diagram where readers need to follow a route, compare lists, locate furnishings, or distinguish named relationships or liturgical steps. Match the house paintings with a pale ground, dark teal and burgundy hierarchy, subtle gold rules, and an unobtrusive OBS imprint when appropriate. Keep chart labels in a highly legible typeface. Coptic-inspired treatment belongs in the title if it remains clear.
+
+## Plan from source data
+
+- **Map or itinerary.** Read the full passage and list stops and travel order before plotting. Use sourced coastlines and independently verified coordinates for ancient places. Natural Earth can supply shoreline geometry and Pleiades can supply ancient place records. Record dataset versions, source pages, and applicable credit. Use labeled markers and legible linework, with uncertainty clearly visible in the legend or caption. Distinguish a narrated sequence of stops from representative connecting lines. Add an inset or split the route into legs if labels collide. Paul’s voyage was reused in the Acts 27–28 studies where each leg had direct textual support.
+- **Genealogy.** Transcribe the intended sequence and direction from the cited passages. For Matthew 1 and Luke 3, preserve each author’s structure in separately labeled columns. Label selected names or deliberately omitted spans when space calls for an overview. Treat any reconciliation of the lists as interpretation. Proofread each copied name, repeat, and relationship against the source.
+- **Floor plan.** Derive orientation, compartments, furnishings, and passage references from the text. Label a schematic as such and state whether it is to scale. For the Tabernacle, make the entrance, curtains, Holy Place, and Holy of Holies readable before adding flourishes. Consider whether the same diagram teaches a distinct point in each passage where it is reused.
+- **Relationship chart.** Use named people, stated relationships, and explicit actions. Directional arrows need labels. For Philemon, distinguish Paul’s appeal, Onesimus’s situation, and the people named in the greeting. Identify textual ambiguity without drawing speculative relationships as established facts.
+- **Liturgical sequence.** Confirm the actual rite and order in authoritative sources for the tradition named in the lesson. For Coptic infant initiation, preserve the distinct Baptism, Chrismation, and Holy Communion steps under clear labels. Keep a distinction between observed practice, historical interpretation, and pastoral explanation.
+
+## Draw and verify
+
+Use editable vector geometry and real text for factual diagrams so dates, coordinates, spellings, arrows, and labels can be verified. Prefer a self-contained SVG if the project supports it. Provide alternative text, and add an adjacent summary or textual equivalent for dense graphics. Verify responsive size, contrast, labels, edges, overlaps, and line patterns. For SVGs intended for a site, check the viewBox and load the image through the actual page renderer. Keep assets self-contained and free of scripts or remote dependencies. Use the project’s existing layout, typography, and export practices when available.
+
+Label artifacts as original teaching maps, diagrams, or schematics as appropriate. Put research links, attribution, and unresolved decisions in the records. Present the actual visual candidates at the user’s review checkpoint.

@@ -55,6 +55,7 @@ Supporting skills and portable reference packages:
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/orthodox-biblical-explanation
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/orthodox-apocalyptic-exegesis
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/orthodox-iconography
+npx skills add github.com/george-andraws/coptic-orthodox-ministry/neo-coptic-artwork
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/coptic-lectionary-reference
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/orthodox-shared-references
 npx skills add github.com/george-andraws/coptic-orthodox-ministry/exact-scripture-speaker-ledger
@@ -99,6 +100,7 @@ coptic-orthodox-ministry/
 │   └── standalone/                  ← single topical lessons
 │
 ├── orthodox-biblical-explanation/   ← canonical passage-exegesis support skill
+├── neo-coptic-artwork/              ← neo-Coptic paintings, teaching visuals and OBS style references
 ├── orthodox-iconography/            ← canonical iconography and visual theology skill
 ├── coptic-lectionary-reference/      ← readings, occasions, and Synaxarium lookup skill
 ├── orthodox-apocalyptic-exegesis/    ← canonical apocalyptic Scripture support skill
