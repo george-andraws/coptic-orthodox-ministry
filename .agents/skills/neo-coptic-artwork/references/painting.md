@@ -59,7 +59,7 @@ Replace the bracketed fields before sending. Choose one setting and one frame tr
 
 When the frame drifts, use the generated Simon artwork as a source for the side rails and corner crosses. Match the top plaque to the new words. Keep all elements at the same relative scale, preserve the new subject and check the joins at full resolution. For OBS edits, retain the exact wording, scene and plaque dimensions unless the request changes them. Check the two shadows, gold insets, normal kerning and small alpha heights at 200%. Keep the URL in conventional mixed-case serif type. Check both the full image and a narrow study-column preview against Simon. Use another format or branding when explicitly requested.
 
-Keep supporting architecture simple, with a few large recognizable forms. Show enough of the setting to identify it and keep the strongest contrasts on the primary figures. Check the left and right hands of every figure, including the way the wrists meet their sleeves.
+Keep supporting architecture simple, with a few large recognizable forms. Show enough of the setting to identify it and keep the strongest contrasts on the primary figures. Plan each visible hand and its contact with nearby objects. Allow the pose, clothing, framing and foreground objects to hide parts naturally.
 
 ## Selective frame overlap
 
@@ -117,7 +117,7 @@ An isolated correction works best with a short edit prompt: locate the region, d
 
 Check the final image at full size and again at 480 px wide after fitting the frame and plaques.
 
-- **Figures and animals.** Trace both arms through sleeves to wrists and fingers, including hidden joints. Check feet, hooves, wings and tails against the body. Confirm balance, gaze, relative scale and the effort of the pose.
+- **Figures and animals.** Complete the [visible anatomy review](#visible-anatomy-review) below. Confirm balance, gaze, relative scale and the effort of the pose.
 - **Action and objects.** Follow each grip, staff and tool through the hand. Check weight, contact and direction of flow. For poured water, trace the stream back to the lip of the vessel. Count details specified by the passage, such as the ten strings in Psalm 33.
 - **Setting.** For an indoor scene, confirm that interior walls fill the background and there are no rocks or sky, even in the corners. Outside, check the scale of the landscape and follow branches into the canopy. Repair any straight cutoff or blank strip below the top frame.
 - **Series and border.** Compare the previews side by side. Check for repeated poses, staging and landscapes, confirm recurring figures retain their likenesses and proportions, and count natural overlaps. Verify that each selected detail still crosses the inner rule after export. Keep faces, halos and important gestures clear of the lettering and its shadows.
@@ -125,3 +125,16 @@ Check the final image at full size and again at 480 px wide after fitting the fr
 Zoom the eyes, halos, props, and title. Check the stroke weight of each alpha against adjacent stems, then check every lowercase alpha against the height and baseline of nearby letters, including small connecting words. Verify one gold inset when the title contains any alpha, including a small teal one, and none otherwise. Verify the exact case and spelling of the centered imprint at 480 px. Optional OCR can catch typos. Check the actual lettering visually, especially where an alpha or epsilon is stylized. Compare the new version with the approved frame and palette. Address material defects before sending a candidate as ready for review. Keep the preceding review version if the user may need to compare decisions.
 
 For the OBS series, keep the generator master and stage a versioned WebP at 1600 × 1067, quality 82, when project use calls for that size. Preserve the full frame when converting. Verify the WebP decodes and record its SHA-256 when approval or placement is tracked.
+
+### Visible anatomy review
+
+Inspect every person and creature in each finished export before marking it ready. Start with the whole pose. Magnify every visible hand, foot, animal extremity and uncertain area to 200–300%, keeping enough of the surrounding figure to judge connections. Return to full size and 480 px to check the gesture in context.
+
+**Preserve natural concealment.** A robe can hide both feet, a rope can hide a thumb, and a horse behind a ridge may show only its head and neck. Leave these parts hidden. Never expose, invent or reposition a concealed part just to complete a count. For a partly visible limb, check the visible portions and whether their alignment makes sense across the obstruction.
+
+- **Hands and contact.** Identify the figure’s own left and right sides. Trace shoulder, elbow, sleeve, wrist and palm. For a fully exposed hand, account for four fingers and one opposing thumb on the correct side. Check for fused, duplicated, disconnected or missing digits. Follow any rope, rein or tool through the grip. A hidden thumb needs a plausible place behind the object or palm. Check finger curl, pressure, weight and contact.
+- **Legs and feet.** Follow each visible leg from hip to knee, ankle and foot. Check joint direction, toes, sandal straps, weight-bearing surfaces and contact with the ground or support.
+- **Faces and bodies.** Check eye alignment, gaze, ears, neck, limb count, proportions and balance in perspective. Allow profile views, foreshortening and deliberate iconographic stylization. Check each figure separately where bodies overlap.
+- **Animals and winged figures.** Use the species and the passage to judge the number, position and attachment of legs, paws, hooves, fins, wings and tails. Trace each visible part to its body. Check stance or movement, scale beside riders, tack and reins. For a seraph, check the prescribed wings and the parts they cover.
+
+Record the visible evidence, relevant concealment and any unresolved concern in the review notes for that version. If a visible detail still looks impossible or ambiguous after close inspection, withhold the pass. Repair the smallest affected area or regenerate, then repeat the checks on the whole exported image, including neighboring figures and objects. Flag unresolved cases for human review. File checks and package tests cannot establish anatomical correctness.
