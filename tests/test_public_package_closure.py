@@ -78,6 +78,25 @@ class PublicPackageClosureTest(unittest.TestCase):
                         self.assertTrue(target.is_file(), link)
                         self.assertTrue(target.read_bytes().strip(), link)
 
+    def test_artwork_workflow_links_reach_packaged_sections(self) -> None:
+        root = REPO_ROOT / MANIFEST["mirror_root"] / "neo-coptic-artwork"
+        for source in root.rglob("*.md"):
+            text = source.read_text(encoding="utf-8")
+            for link in re.findall(r"\]\(([^()\s]*#[^()\s]+)\)", text):
+                path, fragment = link.split("#", 1)
+                if "://" in path:
+                    continue
+                with self.subTest(source=source.name, link=link):
+                    target = source.parent / path if path else source
+                    headings = re.findall(
+                        r"^#{1,6} (.+)$", target.read_text(encoding="utf-8"), re.MULTILINE
+                    )
+                    anchors = {
+                        re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-")
+                        for title in headings
+                    }
+                    self.assertIn(fragment, anchors)
+
     def test_passive_reference_package_matches_shared_owners(self):
         package = REPO_ROOT / "orthodox-shared-references" / "references"
         owners = REPO_ROOT / "shared-references"
