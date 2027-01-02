@@ -134,6 +134,14 @@ Zoom the eyes, halos, props, and title. Check the stroke weight of each alpha ag
 
 For the OBS series, keep the generator master and stage a versioned WebP at 1600 × 1067, quality 82, when project use calls for that size. Preserve the full frame when converting. Verify the WebP decodes and record its SHA-256 when approval or placement is tracked.
 
+### Frame and plaque sharpness
+
+1. **Compare the same details.** For every OBS candidate, compare the [Simon frame](../assets/obs-simon-of-cyrene.png), the [raised plaques](../assets/obs-raised-titles.png), the last sharp master for that subject when available, the new master and the decoded delivery file. Check at 480 px wide and full size. Inspect matching crops at 200% using the same display scale. Repeat after each edit, including lettering-only changes. Compare with the original reference even when the previous revision looks acceptable. Small losses can accumulate.
+2. **Trace all four edges.** Check straight, continuous outer and inner rules, clean joins, distinct gold vine outlines, leaf tips and grape clusters against cobalt. Inspect all four red corner tiles for square edges, centered crosses, balanced arms and clear gold outlines. Allow intentional overlaps where the subject covers the inner rule. Check that the rule resumes cleanly and the crosses remain intact.
+3. **Inspect both plaques.** Follow each shoulder, curve and long edge. The thin highlight, gold bevel, burgundy outline and warm exterior shadow should remain distinct. Look for waviness, softened corners, doubled lines, bright sharpening fringes and blocky or smeared color. Confirm the lower plaque meets the outer rule without gaps or clipping. Check the lettering separately for [pigment bleed](#title-bleed-check).
+4. **Locate the loss before repairing.** If the master has deteriorated, return to the sharpest suitable source and reapply only the required change with the approved references. Avoid repeated edits of a degraded copy. If only the export suffers, encode directly from the master once and compare a higher-quality or lossless WebP at the same dimensions. Keep required delivery settings unless a change is authorized. If only the preview looks soft, inspect the decoded file at actual size and check display scaling.
+5. **Record and retest.** Record version, reference, location, scale, affected file and outcome. Hold visible regressions for correction or reviewer decision. Preserve reviewed bytes, version replacements and recheck the frame, title, imprint, scene and interactions on the final export. Flag defects in previously approved artwork without silently replacing it.
+
 ### Title bleed check
 
 1. Inspect every title in the batch side by side at 480 px image width, then at full size and 200% on the exported file. Compare the same area of the master at equal scale. Include short words, the first and last letters and the website imprint.
